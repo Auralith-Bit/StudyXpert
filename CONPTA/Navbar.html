@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyXperts - Navigation</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /*navbar and main header*/
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        :root {
+            --navy-dark-blue: #010a26;
+            --brand-blue: #0b1a4a;
+            --brand-red: #c91818;
+            --text-dark: #1e293b;
+            --white: #ffffff;
+            --border-capsule: #cbd5e1;
+            --pill-active-bg: #fee2e2;
+        }
+
+        body {
+            background-color: #f8fafc;
+        }
+
+        /* --- TOP INFORMATION BAR --- */
+        .top-bar {
+            background-color: #0d1b41;
+            color: var(--white);
+            padding: 12px 0;
+            font-size: 13.5px;
+            font-weight: 500;
+        }
+        .top-bar-container {
+            width: 92%;
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .contact-info {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+        .contact-info a, .contact-info span {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-info a:hover {
+            color: var(--white);
+        }
+
+        .social-links {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .social-links a {
+            color: black;
+            text-decoration: none;
+            font-size: 14px;
+            width: 32px;
+            height: 32px;
+            background-color: rgb(244, 241, 241);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .social-links a:hover {
+            background-color: var(--brand-red);
+            transform: translateY(-2px);
+        }
+
+        /* --- MAIN HEADER --- */
+        .main-header {
+            background-color: var(--white);
+            padding: 16px 0;
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.02);
+            position: sticky;
+            top: 0;
+            z-index: 1002;
+        }
+
+        .header-container {
+            width: 92%;
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-logo-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            background: transparent;
+            border: none;
+        }
+
+        .custom-picture-logo {
+            height: 42px;
+            width: 42px;
+            border-radius: 50%;
+            object-fit: cover;
+            background: transparent;
+        }
+
+        .logo-text {
+            font-family: 'Lora', 'Georgia', serif;
+            font-size: 25px;
+            font-weight: 700;
+            color: #0b2240;
+            letter-spacing: -1.4px;
+            line-height: 1;
+            display: inline-block;
+            white-space: nowrap;
+        }
+
+        .logo-text .highlight {
+            font-family: 'Lora', 'Georgia', serif;
+            color: #c91818;
+            font-weight: 700;
+        }
+
+        .brand-logo-link:hover .custom-picture-logo {
+            transform: scale(1.03);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            border: 1px solid var(--border-capsule);
+            border-radius: 40px;
+            padding: 4px 6px;
+            background-color: var(--white);
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 14.5px;
+            font-weight: 600;
+            padding: 10px 18px;
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s ease;
+        }
+
+        .nav-link i {
+            font-size: 10px;
+            margin-top: 1px;
+            transition: transform 0.2s ease;
+        }
+
+        .nav-item.active .nav-link {
+            background-color: var(--pill-active-bg);
+            color: var(--brand-red);
+        }
+
+        .nav-item:not(.active) .nav-link:hover {
+            color: var(--brand-red);
+        }
+
+        .dropdown-panel {
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%) translateY(15px);
+            background-color: var(--white);
+            min-width: 210px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border: 1px solid #f1f5f9;
+            padding: 8px 0;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.2s ease;
+        }
+
+        .dropdown-panel a {
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: var(--text-dark);
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+        .dropdown-panel a:hover {
+            background-color: #f8fafc;
+            color: var(--brand-red);
+        }
+
+        .dropdown-panel a.active-dropdown-link {
+            color: var(--brand-red);
+            font-weight: 700;
+        }
+
+        @media (min-width: 1024px) {
+            .nav-item.dropdown:hover .dropdown-panel {
+                opacity: 1;
+                visibility: visible;
+                transform: translateX(-50%) translateY(5px);
+            }
+            .nav-item.dropdown:hover .nav-link i {
+                transform: rotate(180deg);
+            }
+        }
+
+        .btn-cta {
+            text-decoration: none;
+            background-color: var(--brand-red);
+            color: var(--white);
+            padding: 12px 26px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-cta:hover {
+            background-color: #a71212;
+        }
+        </style>
+        
+<style>
+/* === Mobile Navigation Toggle (auto-added) === */
+.menu-toggle-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--brand-blue, #0b1a4a);
+    cursor: pointer;
+}
+.menu-toggle-btn .close-icon { display: none; }
+.menu-backdrop {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background-color: rgba(1, 10, 38, 0.4);
+    z-index: 998;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+.menu-backdrop.active { opacity: 1; visibility: visible; }
+@media (max-width: 1024px) {
+    .menu-toggle-btn { display: block; z-index: 1001; }
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 300px;
+        max-width: 85vw;
+        height: 100vh;
+        background-color: #fff;
+        flex-direction: column;
+        align-items: flex-start;
+        border-radius: 0;
+        border: none;
+        border-right: 1px solid #e2e8f0;
+        padding: 90px 24px 30px 24px;
+        gap: 8px;
+        box-shadow: 5px 0 30px rgba(0,0,0,0.06);
+        transition: left 0.3s cubic-bezier(0.4,0,0.2,1);
+        z-index: 1001;
+        overflow-y: auto;
+    }
+    .nav-menu.mobile-open { left: 0; }
+    .nav-item { width: 100%; }
+    .nav-link { width: 100%; padding: 12px 20px; border-radius: 8px; justify-content: space-between; }
+    .dropdown-panel {
+        position: relative; top: 0; left: 0;
+        transform: none !important;
+        box-shadow: none; border: none;
+        padding: 0 0 0 15px;
+        display: none; width: 100%;
+        opacity: 1; visibility: visible;
+    }
+    .nav-item.dropdown-active .dropdown-panel { display: block; }
+    .nav-item.dropdown-active .nav-link i { transform: rotate(180deg); }
+    .menu-toggle-btn.active .open-icon { display: none; }
+    .menu-toggle-btn.active .close-icon { display: block; color: var(--brand-red, #c91818); }
+}
+</style>
+
+<style>
+/* === Floating WhatsApp Button (auto-added) === */
+.whatsapp-float {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 58px;
+    height: 58px;
+    background-color: #25D366;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.28);
+    z-index: 1005;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+.whatsapp-float:hover {
+    transform: scale(1.08);
+    color: #ffffff;
+}
+@media (max-width: 480px) {
+    .whatsapp-float { width: 50px; height: 50px; font-size: 25px; bottom: 16px; right: 16px; }
+}
+</style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div class="contact-info">
+                <a href="tel:+9779800793374"><i class="fa-solid fa-phone"></i> +977 9800793374</a>
+                <a href="mailto:studyxperts24@gmail.com"><i class="fa-solid fa-envelope"></i> studyxperts24@gmail.com</a>
+                <span><i class="fa-solid fa-clock"></i> 6:00 AM - 9:00 PM</span>
+                <a href="https://wa.me/9779712098500" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +977 9712098500</a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="header-container">
+
+            <a href="Home.html" class="brand-logo-link">
+                <img src="logo.png" alt="StudyXperts Logo" class="custom-picture-logo">
+                <span class="logo-text">Study<span class="highlight">Xperts</span></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <div class="nav-item">
+                    <a href="Home.html" class="nav-link">Home</a>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Study Abroad<i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-panel">
+                        <a href="StudyInAustralia.html">Study in Australia</a>
+                        <a href="uk.html">Study in UK</a>
+                        <a href="StudyinEurope.html">Study in Europe</a>
+                        <a href="StudyInNewZealand.html">Study in New Zealand</a>
+                        <a href="StudyInCanada.html">Study in Canada</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Test Prep <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-panel">
+                        <a href="check.html">IELTS Coaching</a>
+                        <a href="PTE.html">PTE Academic</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Services <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="dropdown-panel">
+                        <a href="visaAss2.html">Visa Counseling</a>
+                        <a href="studentcon1.html">Documentation Support</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </div>
+                <div class="nav-item">
+                    <a href="blog.html" class="nav-link">Blog</a>
+                </div>
+                <div class="nav-item active ">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </div>
+            </nav>
+
+            <div class="cta-wrapper">
+                <a href="#" class="btn-cta">Free Counseling</a>
+            </div>
+
+        </div>
+    </header>
+    
