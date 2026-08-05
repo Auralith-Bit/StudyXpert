@@ -35,16 +35,16 @@
         }
         body {
             background-color: #f8fafc;
-            overflow-x: hidden;
-            /* keep scrolling but hide scrollbar visuals to match StudyInAustralia behaviour */
-            overflow-y: auto;
-            scrollbar-width: none; 
-            -ms-overflow-style: none; 
+            overflow-x: clip;
         }
         /* Webkit browsers (Chrome/Safari) hide the scrollbar while allowing scroll */
-        body::-webkit-scrollbar {
+        html::-webkit-scrollbar {
             width: 0px;
             background: transparent;
+        }
+        html {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
         }
 body::before {
     content: '';
@@ -2577,8 +2577,7 @@ background-size: cover;
             </div>
         </div>
     </div>
-    <section class="hero-section">
-        <header class="main-header">
+    <header class="main-header">
             <div class="header-container">    
                <a href="Home.html" class="brand-logo-link">
     <img src="logo.png" alt="StudyXperts Logo" class="custom-picture-logo">
@@ -2638,6 +2637,8 @@ background-size: cover;
                 </button>
             </div>
         </header>
+
+<section class="hero-section">
         <div class="hero-container">
             <div class="hero-content">
                    <div class="trust-badge">
