@@ -922,25 +922,8 @@
 /* Team Section Container */
 .team-section {
   width: 100%;
-  padding: 30px 0 30px 0;
-  padding-bottom: 60px;
+  padding: 70px 0;
   background-color: #faf9f6;
-}
-
-.team-cards {
-  display: flex;
-  gap: 16px;
-  justify-content: center;
-  align-items: flex-start;
-  margin-top: 40px;
-}
-
-/* Individual Card Container */
-.team-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
 }
 
 .team-container {
@@ -952,7 +935,7 @@
 /* Header Styles */
 .team-header {
   text-align: center;
-  margin-bottom: 45px;
+  margin-bottom: 50px;
 }
 
 .team-subtitle {
@@ -986,53 +969,78 @@
   line-height: 1.6;
 }
 
+/* Team Cards */
+.team-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1020px;
+  margin: 0 auto;
+}
 
-/* --- SHAPE STYLES  */
+/* Individual Card Container */
+.team-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #eef0f5;
+  border-radius: 20px;
+  padding: 38px 24px 32px;
+  box-shadow: 0 10px 26px rgba(3, 23, 57, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-/* Concave  (Beige) color*/
-.shape, .shape2, .shape4 {
-  width: 200px;
-  height: 280px;
-  background: #a7501d; 
-  clip-path: path("M 0,25 Q 100,75 200,25 L 200,235 Q 100,280 0,235 Z");
-  overflow: hidden;
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(3, 23, 57, 0.15);
+}
+
+/* --- SHAPE STYLES (circular portrait frames) --- */
+.shape, .shape1, .shape2, .shape4 {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  padding: 6px;
+  background: linear-gradient(135deg, #c92127, #e85d4a);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  margin-bottom: 20px;
 }
-/* Convex (Pink) */
+
 .shape1, .shape3 {
-  width: 200px;
-  height: 280px;
-  background: #f7c3c4; 
-  clip-path: path("M 0,35 Q 100,0 200,35 L 200,245 Q 100,210 0,245 Z");
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
+  background: linear-gradient(135deg, #0b1a4a, #2f4f9e);
 }
 
-.shape img, .shape1 img, 
+.shape img, .shape1 img,
 .shape2 img, .shape3 img, .shape4 img {
-  width: 110%;
+  width: 100%;
   height: 100%;
+  border-radius: 50%;
   object-fit: cover;
-  object-position: center 90%; 
-  transform: scale(0.89); 
+  object-position: center 30%;
+  border: 4px solid #ffffff;
   transition: transform 0.3s ease;
 }
 
+.team-card:hover .shape img,
+.team-card:hover .shape1 img,
+.team-card:hover .shape2 img {
+  transform: scale(1.05);
+}
+
 .team-info {
-  margin-top: 15px;
+  margin-top: 0;
 }
 
 .team-info h3 {
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 700;
-  color: #333333;
+  color: #031739;
   margin: 0 0 4px 0;
 }
 
@@ -1040,23 +1048,36 @@
   font-family: sans-serif;
   font-size: 13px;
   color: #6f6f6f;
-  margin: 0;
+  margin: 0 0 12px 0;
 }
 
 .team-contact {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   font-family: sans-serif;
   font-size: 13px;
   color: #c92127;
   text-decoration: none;
-  margin-top: 8px;
   font-weight: 600;
+  background: #fdecec;
+  border: 1px solid #f5d3d3;
+  padding: 7px 14px;
+  border-radius: 30px;
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
 .team-contact:hover {
-  text-decoration: underline;
+  background: #c92127;
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .team-cards {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
 }
 
 /* Trust & Credibility Section */
@@ -1858,7 +1879,7 @@
 
       <div class="team-card">
         <div class="shape">
-          <img src="images/man1.jpeg" alt="Aslam Dewan">
+          <img src="images/aslam-dewan.jpeg" alt="Aslam Dewan">
         </div>
         <div class="team-info">
           <h3>Aslam Dewan</h3>
@@ -1869,7 +1890,7 @@
 
       <div class="team-card">
         <div class="shape1">
-          <img src="images/man2.jpeg" alt="Niraj Barai">
+          <img src="images/niraj-barai.jpeg" alt="Niraj Barai">
         </div>
         <div class="team-info">
           <h3>Niraj Barai</h3>
@@ -1880,7 +1901,7 @@
 
       <div class="team-card">
         <div class="shape2">
-          <img src="images/man1.jpeg" alt="Aamir Shah">
+          <img src="images/aamir-shah.jpeg" alt="Aamir Shah">
         </div>
         <div class="team-info">
           <h3>Aamir Shah</h3>
