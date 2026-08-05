@@ -200,6 +200,31 @@ This is a static site with no build tools. To modify:
 
 ---
 
+## Deployment (Vercel)
+
+The site is served from the `CONPTA/` directory. A `vercel.json` at the repo root configures this:
+
+```json
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "CONPTA",
+  "rewrites": [
+    { "source": "/", "destination": "/Home.html" }
+  ]
+}
+```
+
+- `outputDirectory` tells Vercel to serve the files inside `CONPTA/` as the site root.
+- The rewrite makes `/` resolve to `Home.html` (there is no `index.html`).
+
+Connect the repo to Vercel and it will auto-detect this config — no build command, no dashboard settings required. To test locally, run a static server from `CONPTA/`:
+
+```bash
+python -m http.server 8080 --directory CONPTA
+```
+
+---
+
 ## Contact
 
 **StudyXperts**
