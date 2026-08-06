@@ -30,6 +30,68 @@
   <link rel="stylesheet" href="Testimonial.css">
 
 <style>
+/* === Mobile Navigation Toggle (auto-added) === */
+.menu-toggle-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--brand-blue, #0b1a4a);
+    cursor: pointer;
+}
+.menu-toggle-btn .close-icon { display: none; }
+.menu-backdrop {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background-color: rgba(1, 10, 38, 0.4);
+    z-index: 998;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+.menu-backdrop.active { opacity: 1; visibility: visible; }
+@media (max-width: 1024px) {
+    .menu-toggle-btn { display: block; z-index: 1001; }
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 300px;
+        max-width: 85vw;
+        height: 100vh;
+        background-color: #fff;
+        flex-direction: column;
+        align-items: flex-start;
+        border-radius: 0;
+        border: none;
+        border-right: 1px solid #e2e8f0;
+        padding: 90px 24px 30px 24px;
+        gap: 8px;
+        box-shadow: 5px 0 30px rgba(0,0,0,0.06);
+        transition: left 0.3s cubic-bezier(0.4,0,0.2,1);
+        z-index: 1001;
+        overflow-y: auto;
+    }
+    .nav-menu.active { left: 0; }
+    .nav-item { width: 100%; }
+    .nav-link { width: 100%; padding: 12px 20px; border-radius: 8px; justify-content: space-between; }
+    .dropdown-panel {
+        position: relative; top: 0; left: 0;
+        transform: none !important;
+        box-shadow: none; border: none;
+        padding: 0 0 0 15px;
+        display: none; width: 100%;
+        opacity: 1; visibility: visible;
+    }
+    .nav-item.dropdown-active .dropdown-panel { display: block; }
+    .nav-item.dropdown-active .nav-link i { transform: rotate(180deg); }
+    .menu-toggle-btn.active .open-icon { display: none; }
+    .menu-toggle-btn.active .close-icon { display: block; color: var(--brand-red, #c91818); }
+}
+</style>
+
+<style>
 /* === Floating WhatsApp Button (auto-added) === */
 .whatsapp-float {
     position: fixed;
