@@ -7,17 +7,11 @@
 
         html {
             width: 100%;
-            overflow-x: clip;
             background-color: #ffffff;
-            scrollbar-width: none;
-            -ms-overflow-style: none;
         }
-
-        html::-webkit-scrollbar { width: 0px; background: transparent; }
 
         body {
             width: 100%;
-            overflow-x: clip;
             background-color: #ffffff;
         }
 

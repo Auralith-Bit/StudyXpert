@@ -21,17 +21,11 @@
 }
 
 html {
-  overflow-x: clip;
   width: 100%;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
 }
-
-html::-webkit-scrollbar { width: 0px; background: transparent; }
 
 body {
   background-color: #f8fafc;
-  overflow-x: clip;
   width: 100%;
 }
 

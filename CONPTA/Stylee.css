@@ -18,20 +18,11 @@
         }
 
  html, body {
-    overflow-x: clip;
     background-color: #f8fafc;
 }
-
-html {
-    scrollbar-width: none; /* Firefox */
-    -ms-overflow-style: none; /* IE 10+ */
-}
-
-html::-webkit-scrollbar { width: 0px; background: transparent; }
 
 body {
     background-color: #f8fafc;
-    overflow-x: clip;
 }
 
         .hero-container {
@@ -1217,7 +1208,6 @@ body::-webkit-scrollbar {
 
         html, body {
             width: 100%;
-            overflow-x: clip;
             background-color: #f8fafc;
         }
 

@@ -28,14 +28,24 @@
 
 body {
     font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+    background-color: #f8fafc;
 }
+
+html {
+    overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar { width: 0px; background: transparent; }
 
 /* --- TOP INFORMATION BAR --- */
 .top-bar {
     background-color: #0d1b41;
     color: var(--white);
-    padding: 12px 0;
-    font-size: 13.5px;
+    padding: 10px 0;
+    font-size: 13px;
     font-weight: 500;
 }
 
@@ -51,7 +61,9 @@ body {
 .contact-info {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: 20px;
+    flex-wrap: nowrap;
+    overflow: hidden;
 }
 
 .contact-info a,
@@ -60,7 +72,9 @@ body {
     text-decoration: none;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
+    white-space: nowrap;
+    font-size: 13px;
 }
 
 .contact-info a:hover {
@@ -70,25 +84,21 @@ body {
 .social-links {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
+    flex-shrink: 0;
 }
 
 .social-links a {
-    color: black;
+    color: white;
     text-decoration: none;
     font-size: 14px;
-    width: 32px;
-    height: 32px;
-    background-color: rgb(244, 241, 241);
-    border-radius: 50%;
     display: flex;
-    justify-content: center;
     align-items: center;
-    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: all 0.2s ease;
 }
 
 .social-links a:hover {
-    background-color: var(--brand-red);
+    color: var(--brand-red);
     transform: translateY(-2px);
 }
 
@@ -100,6 +110,7 @@ body {
     position: sticky;
     top: 0;
     z-index: 1002;
+    overflow: visible;
 }
 
 .header-container {
@@ -109,6 +120,8 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 16px;
+    overflow: visible;
 }
 
 .brand-logo-link {
@@ -118,6 +131,7 @@ body {
     text-decoration: none;
     background: transparent;
     border: none;
+    flex-shrink: 0;
 }
 
 .custom-picture-logo {
@@ -158,6 +172,8 @@ body {
     border-radius: 40px;
     padding: 4px 6px;
     background-color: var(--white);
+    flex-shrink: 1;
+    min-width: 0;
 }
 
 .nav-item {
@@ -169,12 +185,13 @@ body {
     color: var(--text-dark);
     font-size: 14.5px;
     font-weight: 600;
-    padding: 10px 18px;
+    padding: 10px 14px;
     border-radius: 30px;
     display: flex;
     align-items: center;
     gap: 6px;
     transition: all 0.2s ease;
+    white-space: nowrap;
 }
 
 .nav-link i {
@@ -244,6 +261,7 @@ body {
 .cta-wrapper {
     display: flex;
     align-items: center;
+    flex-shrink: 0;
 }
 
 /* --- CALL TO ACTION BUTTON --- */
@@ -571,32 +589,59 @@ body {
     }
 }
 
-@media (max-width: 480px) {
-    .footer-container {
-        grid-template-columns: 1fr;
+@media (max-width: 1200px) {
+    .nav-link {
+        padding: 10px 10px;
+        font-size: 13.5px;
     }
+    .brand-logo-link .logo-text {
+        font-size: 22px;
+    }
+    .cta-wrapper .btn-cta {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+    .contact-info {
+        gap: 14px;
+    }
+}
 
+@media (max-width: 768px) {
     .top-bar-container {
         flex-wrap: wrap;
         justify-content: center;
         row-gap: 6px;
     }
-
     .contact-info {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 6px 18px;
+        gap: 6px 14px;
         font-size: 12px;
+    }
+    .social-links {
+        gap: 10px;
+    }
+    .nav-link {
+        padding: 10px 8px;
+        font-size: 12.5px;
+    }
+    .brand-logo-link .logo-text {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info {
+        font-size: 11px;
+        gap: 4px 12px;
     }
 
     .social-links {
         gap: 10px;
-    }
-
-    .social-links a {
-        width: 28px;
-        height: 28px;
-        font-size: 12px;
     }
 
     .header-container {
@@ -609,7 +654,7 @@ body {
     }
 
     .brand-logo-link .logo-text {
-        font-size: 20px;
+        font-size: 18px;
         letter-spacing: -1px;
     }
 
