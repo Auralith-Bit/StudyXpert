@@ -437,13 +437,13 @@ s
     font-weight: 500;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
     .why-us-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 480px) {
     .why-us-grid {
         grid-template-columns: 1fr;
     }
@@ -524,7 +524,7 @@ font-weight: 600;
 letter-spacing: 0.3px;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
 .stats-section {
     background-attachment: scroll; 
     padding: 1px 0;
@@ -843,7 +843,7 @@ opacity: 90%;
     border-top: 8px solid #3a9247;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 480px) {
     .office-map-wrapper {
         height: 320px;
     }

@@ -108,7 +108,7 @@ body {
             display: flex;
             flex-direction: column;
             overflow: hidden;
-            background: url('images/Aus.png') no-repeat center center;
+            background: url('images/Aus.jpg') no-repeat center center;
             background-size: cover;
         }
 
@@ -762,7 +762,7 @@ body {
 }
 
 .stats-strip-section {
-    background-image: url('images/studyAUS.png'); 
+    background-image: url('images/studyAUS.jpg'); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

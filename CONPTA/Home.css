@@ -492,7 +492,7 @@
     }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 480px) {
     .testimonials-section {
         padding: 40px 24px !important; 
     }
@@ -590,7 +590,7 @@
     padding: 0 4px !important;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 480px) {
     .testimonials-section .arrow-btn {
         width: 42px;
         height: 42px;
@@ -902,7 +902,7 @@
     line-height: 1.4 !important;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
     .office-container {
         flex-direction: column;
     }
@@ -1097,7 +1097,7 @@
     background-color: #a71212;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
     .booking-cta-card {
         flex-direction: column;
     }
@@ -1300,7 +1300,7 @@
     }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 480px) {
     .footer-container {
         grid-template-columns: 1fr;
     }
