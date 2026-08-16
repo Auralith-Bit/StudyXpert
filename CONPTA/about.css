@@ -1019,7 +1019,7 @@ grid-template-columns: 1fr;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
-}s
+}
 .value-card {
   background-color: #ffffff;
   border: 1px solid #d6dfec;
