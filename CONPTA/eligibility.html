@@ -57,72 +57,6 @@
     </div>
 </div>
 
-<!-- ===== MAIN HEADER / NAVIGATION ===== -->
-<header class="main-header">
-    <div class="header-container">
-
-        <a href="Home.html" class="brand-logo-link">
-            <img src="logo.png" alt="Study Xperts Consultancy Logo" class="custom-picture-logo" loading="eager" decoding="async" fetchpriority="high">
-            <span class="logo-text">Study<span class="highlight">Xperts</span></span>
-        </a>
-
-        <nav class="nav-menu" id="navMenu">
-            <div class="nav-item">
-                <a href="Home.html" class="nav-link">Home</a>
-            </div>
-            <div class="nav-item dropdown">
-                <a href="#" class="nav-link">Study Abroad <i class="fa-solid fa-chevron-down"></i></a>
-                <div class="dropdown-panel">
-                    <a href="StudyInAustralia.html" >Study in Australia</a>
-                    <a href="uk.html" >Study in UK</a>
-                    <a href="StudyinEurope.html" >Study in Europe</a>
-                    <a href="StudyInNewZealand.html" >Study in New Zealand</a>
-                    <a href="StudyInCanada.html" >Study in Canada</a>
-                </div>
-            </div>
-            <div class="nav-item dropdown">
-                <a href="#" class="nav-link">Test Prep <i class="fa-solid fa-chevron-down"></i></a>
-                <div class="dropdown-panel">
-                    <a href="check.html" >IELTS Coaching</a>
-                    <a href="PTE.html" >PTE Academic</a>
-                </div>
-            </div>
-            <div class="nav-item dropdown">
-                <a href="#" class="nav-link">Services <i class="fa-solid fa-chevron-down"></i></a>
-                <div class="dropdown-panel">
-                    <a href="studentcon1.html" >Student Counseling</a>
-                    <a href="visaAss2.html" >Visa Assistance</a>
-                    <a href="scholarship.html" >Scholarship Guidance</a>
-                    <a href="departure.html" >Pre-Departure Briefing</a>
-                </div>
-            </div>
-            <div class="nav-item dropdown">
-                <a href="#" class="nav-link">Explore <i class="fa-solid fa-chevron-down"></i></a>
-                <div class="dropdown-panel">
-                    <a href="about.html" >About</a>
-                    <a href="gallery.html" >Gallery</a>
-                    <a href="Testimonial.html" >Testimonials</a>
-                </div>
-            </div>
-            <div class="nav-item">
-                <a href="blog.html" class="nav-link">Blog</a>
-            </div>
-            <div class="nav-item">
-                <a href="contact.html" class="nav-link">Contact</a>
-            </div>
-        </nav>
-
-        <div class="cta-wrapper">
-            <a href="eligibility.html" class="btn-cta">Free Counseling</a>
-        </div>
-        <button class="menu-toggle-btn" id="menuToggleBtn" aria-label="Toggle navigation menu">
-            <i class="fa-solid fa-bars open-icon"></i>
-            <i class="fa-solid fa-xmark close-icon"></i>
-        </button>
-
-    </div>
-</header>
-
 <div class="counseling-page-container">
     <!-- LEFT COLUMN-->
     <div class="info-panel">
@@ -213,51 +147,117 @@
                 </div>
             </div>
 
-            <h2 class="form-title">Tell us about yourself</h2>
+            <h2 class="form-title" id="eligFormTitle">Tell us about yourself</h2>
 
             <form id="eligibilityForm" method="POST">
-                                                                <input type="hidden" name="destinationCountry" id="hiddenCountry" value="">
+                <input type="hidden" name="destinationCountry" id="hiddenCountry" value="">
 
-                <div class="form-group">
-                    <label for="counselingFullName">Full Name *</label>
-                    <input type="text" id="counselingFullName" name="fullName" placeholder="Your full name" required>
-                </div>
-
-                <div class="form-grid-2col">
+                <div id="eligStep1">
                     <div class="form-group">
-                        <label for="counselingPhone">Phone *</label>
-                        <input type="tel" id="counselingPhone" name="phone" placeholder="977-98XXXXXXXX" required>
+                        <label for="counselingFullName">Full Name *</label>
+                        <input type="text" id="counselingFullName" name="fullName" placeholder="Your full name" required>
                     </div>
+
+                    <div class="form-grid-2col">
+                        <div class="form-group">
+                            <label for="counselingPhone">Phone *</label>
+                            <input type="tel" id="counselingPhone" name="phone" placeholder="977-98XXXXXXXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="counselingEmail">Email</label>
+                            <input type="email" id="counselingEmail" name="email" placeholder="you@email.com">
+                        </div>
+                    </div>
+
                     <div class="form-group">
-                        <label for="counselingEmail">Email</label>
-                        <input type="email" id="counselingEmail" name="email" placeholder="you@email.com">
+                        <label for="counselingCity">Your City</label>
+                        <input type="text" id="counselingCity" name="city" placeholder="e.g. Bhairahawa">
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="cancel-btn" onclick="window.location.href='Home.html'">Cancel</button>
+                        <button type="button" class="continue-btn" id="eligNext1">
+                            <span>Continue</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
                     </div>
                 </div>
 
-                <div class="form-group">
-                    <label for="counselingCity">Your City</label>
-                    <input type="text" id="counselingCity" name="city" placeholder="e.g. Bhairahawa">
+                <div id="eligStep2" style="display:none;">
+                    <div class="form-group">
+                        <label>Preferred Country *</label>
+                        <div class="elig-country-box" id="eligCountryBox">
+                            <span class="elig-country-label">Selected on the left panel</span>
+                            <span class="elig-country-value" id="eligCountryDisplay">Not selected yet</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eligIntake">Preferred Intake</label>
+                        <select id="eligIntake" name="preferredIntake">
+                            <option value="">Select an intake</option>
+                            <option value="jan">January Intake</option>
+                            <option value="may">May Intake</option>
+                            <option value="sep">September Intake</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eligBudget">Budget Range</label>
+                        <select id="eligBudget" name="budgetRange">
+                            <option value="">Select budget range</option>
+                            <option value="below-15">Below 15 Lakh</option>
+                            <option value="15-25">15 – 25 Lakh</option>
+                            <option value="25-40">25 – 40 Lakh</option>
+                            <option value="above-40">Above 40 Lakh</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="cancel-btn" id="eligBack2">Back</button>
+                        <button type="button" class="continue-btn" id="eligNext2">
+                            <span>Continue</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                    </div>
                 </div>
 
-                <div class="form-actions">
-                    <button type="button" class="cancel-btn" onclick="window.location.href='Home.html'">Cancel</button>
-                    <button type="submit" class="continue-btn">
-                        <span>Continue</span>
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                            <polyline points="12 5 19 12 12 19"></polyline>
-                        </svg>
-                    </button>
-                </div>
+                <div id="eligStep3" style="display:none;">
+                    <div class="elig-summary">
+                        <div class="elig-summary-row"><span class="elig-summary-label">Full Name</span><span class="elig-summary-value" id="eligSumName"></span></div>
+                        <div class="elig-summary-row"><span class="elig-summary-label">Phone</span><span class="elig-summary-value" id="eligSumPhone"></span></div>
+                        <div class="elig-summary-row"><span class="elig-summary-label">Email</span><span class="elig-summary-value" id="eligSumEmail"></span></div>
+                        <div class="elig-summary-row"><span class="elig-summary-label">City</span><span class="elig-summary-value" id="eligSumCity"></span></div>
+                        <div class="elig-summary-row"><span class="elig-summary-label">Preferred Country</span><span class="elig-summary-value" id="eligSumCountry"></span></div>
+                        <div class="elig-summary-row"><span class="elig-summary-label">Preferred Intake</span><span class="elig-summary-value" id="eligSumIntake"></span></div>
+                        <div class="elig-summary-row"><span class="elig-summary-label">Budget Range</span><span class="elig-summary-value" id="eligSumBudget"></span></div>
+                    </div>
 
+                    <div class="form-actions">
+                        <button type="button" class="cancel-btn" id="eligBack3">Back</button>
+                        <button type="submit" class="continue-btn" id="eligSubmit">
+                            <span>Submit Request</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
             </form>
 
-            <div id="eligibilitySuccess" style="display:none;text-align:center;padding:48px 20px;">
-                <div style="width:64px;height:64px;border-radius:50%;background:#c92127;color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 16px;">
+            <div id="eligibilitySuccess" style="display:none;text-align:center;padding:30px 10px;">
+                <div style="width:60px;height:60px;border-radius:50%;background:#e6f9ed;color:#22c55e;display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 16px;">
                     <i class="fa-solid fa-check"></i>
                 </div>
-                <h3 style="color:#fff;font-size:20px;margin:0 0 8px;font-family:'Plus Jakarta Sans',sans-serif;">Thank You!</h3>
-                <p style="color:#cbd5e1;font-size:14px;line-height:1.6;margin:0;">We have opened WhatsApp with your details.<br>Please press <strong style="color:#fff;">Send</strong> to confirm your request.</p>
+                <h3 style="font-family:'Playfair Display',Georgia,serif;color:#0b1a4a;font-size:20px;margin:0 0 8px;">Thank You!</h3>
+                <p style="color:#64748b;font-size:13px;line-height:1.5;margin:0;">We have opened WhatsApp with your details.<br>Please press <strong style="color:#0b1a4a;">Send</strong> to confirm your request.</p>
             </div>
         </div>
     </div>
@@ -376,24 +376,131 @@ document.addEventListener('DOMContentLoaded', function() {
 
     select.addEventListener('change', function() {
         showRequirements(this.value);
+        updateCountryDisplay();
     });
 
     var eligibilityForm = document.getElementById('eligibilityForm');
+    var eligStep1 = document.getElementById('eligStep1');
+    var eligStep2 = document.getElementById('eligStep2');
+    var eligStep3 = document.getElementById('eligStep3');
+    var eligTitle = document.getElementById('eligFormTitle');
+    var stepItems = document.querySelectorAll('.step-item');
+    var currentStep = 1;
+
+    function markInvalid(el) {
+        if (!el) return;
+        el.classList.add('invalid');
+        el.focus();
+    }
+
+    function optionLabel(sel) {
+        if (!sel || !sel.selectedIndex) return '';
+        return sel.options[sel.selectedIndex].text;
+    }
+
+    function countryTitle(key) {
+        if (!key) return '';
+        return (countryData[key] && countryData[key].title) || key;
+    }
+
+    function updateCountryDisplay() {
+        var key = hiddenCountry ? hiddenCountry.value : '';
+        var display = document.getElementById('eligCountryDisplay');
+        if (display) display.textContent = countryTitle(key) || 'Not selected yet';
+        var box = document.getElementById('eligCountryBox');
+        if (box) box.classList.remove('invalid');
+    }
+
+    function setSummary(id, value) {
+        document.getElementById(id).textContent = value || '—';
+    }
+
+    function fillSummary() {
+        var val = function (id) { return document.getElementById(id).value.trim(); };
+        setSummary('eligSumName', val('counselingFullName'));
+        setSummary('eligSumPhone', val('counselingPhone'));
+        setSummary('eligSumEmail', val('counselingEmail'));
+        setSummary('eligSumCity', val('counselingCity'));
+        setSummary('eligSumCountry', countryTitle(hiddenCountry ? hiddenCountry.value : ''));
+        setSummary('eligSumIntake', optionLabel(document.getElementById('eligIntake')));
+        setSummary('eligSumBudget', optionLabel(document.getElementById('eligBudget')));
+    }
+
+    function showStep(n) {
+        if (!eligStep1 || !eligStep2 || !eligStep3) return;
+        currentStep = n;
+        eligStep1.style.display = n === 1 ? '' : 'none';
+        eligStep2.style.display = n === 2 ? '' : 'none';
+        eligStep3.style.display = n === 3 ? '' : 'none';
+        stepItems.forEach(function (item, i) {
+            item.classList.toggle('active', i + 1 === n);
+        });
+        if (eligTitle) {
+            eligTitle.textContent = n === 1 ? 'Tell us about yourself' : (n === 2 ? 'Your Study Preference' : 'Confirm Your Details');
+        }
+        if (n === 2) updateCountryDisplay();
+        if (n === 3) fillSummary();
+    }
+
     if (eligibilityForm) {
+        eligibilityForm.addEventListener('input', function (e) {
+            if (e.target.classList) e.target.classList.remove('invalid');
+        });
+        eligibilityForm.addEventListener('change', function (e) {
+            if (e.target.classList) e.target.classList.remove('invalid');
+        });
+
+        var next1 = document.getElementById('eligNext1');
+        if (next1) next1.addEventListener('click', function () {
+            var nameField = document.getElementById('counselingFullName');
+            var phoneField = document.getElementById('counselingPhone');
+            if (!nameField.value.trim()) { markInvalid(nameField); return; }
+            if (!phoneField.value.trim()) { markInvalid(phoneField); return; }
+            showStep(2);
+        });
+
+        var next2 = document.getElementById('eligNext2');
+        if (next2) next2.addEventListener('click', function () {
+            if (!hiddenCountry || !hiddenCountry.value) {
+                markInvalid(document.getElementById('eligCountryBox'));
+                var sel = document.getElementById('countrySelect');
+                if (sel) {
+                    sel.focus();
+                    sel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+                return;
+            }
+            showStep(3);
+        });
+
+        var back2 = document.getElementById('eligBack2');
+        if (back2) back2.addEventListener('click', function () { showStep(1); });
+
+        var back3 = document.getElementById('eligBack3');
+        if (back3) back3.addEventListener('click', function () { showStep(2); });
+
         eligibilityForm.addEventListener('submit', function (e) {
             e.preventDefault();
             var fullName = document.getElementById('counselingFullName').value.trim();
             var phone = document.getElementById('counselingPhone').value.trim();
+            if (!fullName) { markInvalid(document.getElementById('counselingFullName')); showStep(1); return; }
+            if (!phone) { markInvalid(document.getElementById('counselingPhone')); showStep(1); return; }
+            var countryKey = hiddenCountry ? hiddenCountry.value : '';
+            if (!countryKey) { markInvalid(document.getElementById('eligCountryBox')); showStep(2); return; }
+
             var email = document.getElementById('counselingEmail').value.trim();
             var city = document.getElementById('counselingCity').value.trim();
-            var countryKey = hiddenCountry ? hiddenCountry.value : '';
+            var intakeSel = document.getElementById('eligIntake');
+            var budgetSel = document.getElementById('eligBudget');
 
             var lines = ['*New Counselling Request - Study Xperts*', ''];
             lines.push('Name: ' + fullName);
             lines.push('Phone: ' + phone);
             if (email) lines.push('Email: ' + email);
             if (city) lines.push('City: ' + city);
-            if (countryKey && countryData[countryKey]) lines.push('Preferred Country: ' + countryData[countryKey].title);
+            if (countryKey) lines.push('Preferred Country: ' + countryTitle(countryKey));
+            if (intakeSel && intakeSel.value) lines.push('Preferred Intake: ' + optionLabel(intakeSel));
+            if (budgetSel && budgetSel.value) lines.push('Budget Range: ' + optionLabel(budgetSel));
 
             window.open('https://wa.me/9779712098500?text=' + encodeURIComponent(lines.join('\n')), '_blank');
 
@@ -409,88 +516,5 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 </script>
-<footer class="site-footer">
-    <div class="footer-container">
-
-        <div class="footer-col">
-            <div class="footer-brand-logo">
-                <img src="logo.png" alt="Study Xperts Consultancy Logo" class="brand-img" loading="eager" decoding="async" fetchpriority="high">
-                <span>Study <span class="highlight">Xperts</span></span>
-            </div>
-            <p>Bringing world-class education opportunities closer to you with expert counseling, personalized guidance, and trusted admission &amp; visa support.</p>
-            <div class="footer-socials">
-                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                <a href="https://www.tiktok.com/@studyxperts?_r=1&_t=ZS-989qhb0m1MP" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-                <a href="https://www.instagram.com/study_xperts?igsh=cDN0d3Z0OWxmdWw5&utm_source=qr" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.facebook.com/share/1EKE9e5Ci7/?mibextid=wwXIfr" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-            </div>
-        </div>
-
-        <div class="footer-col">
-            <h4>Quick Links</h4>
-            <ul>
-                <li><a href="Home.html">Home</a></li>
-                <li><a href="Review.html">Review/Feedback</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="Testimonial.html">Testimonial</a></li>
-                <li><a href="eligibility.html">Free Counselling</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-        </div>
-
-        <div class="footer-col">
-            <h4>Study Destinations</h4>
-            <ul>
-                <li><a href="StudyInAustralia.html">Study in Australia</a></li>
-                <li><a href="uk.html">Study in UK</a></li>
-                <li><a href="StudyInNewZealand.html">Study in NZ</a></li>
-                <li><a href="StudyInCanada.html">Study in Canada</a></li>
-                <li><a href="StudyinEurope.html">Study in EU</a></li>
-            </ul>
-        </div>
-
-        <div class="footer-col">
-            <h4>Contact Us</h4>
-            <div class="footer-contact-item">
-                <i class="fa-solid fa-location-dot"></i>
-                <span>S.N.P-04, Bhairahawa, Nepal</span>
-            </div>
-            <div class="footer-contact-item">
-                <i class="fa-solid fa-phone"></i>
-                <span>+977 9800793374<br>+977 9800793374</span>
-            </div>
-            <div class="footer-contact-item">
-                <i class="fa-brands fa-whatsapp"></i>
-                <a href="https://wa.me/9779712098500" target="_blank" rel="noopener">+977 9712098500</a>
-            </div>
-            <div class="footer-contact-item">
-                <i class="fa-solid fa-envelope"></i>
-                <a href="mailto:Study Xperts24@gmail.com">Study Xperts24@gmail.com</a>
-            </div>
-        </div>
-
-        <div class="footer-col">
-            <div class="footer-subscribe-box">
-                <h4>Subscribe</h4>
-                <form class="footer-subscribe-form" id="subscribeForm" method="POST">
-                                                            <input type="email" name="email" placeholder="Email address" required>
-                    <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
-                </form>
-                <p>Hello, we are Study Xperts. Our goal is to translate lives in the extreme positive effects from worldly revolutionizing companies engaged with their clients &amp; their team.</p>
-            </div>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom-bar">
-        <p>© 2026 Study Xperts. All rights reserved.</p>
-    </div>
-</footer>
-
-<div class="menu-backdrop" id="menuBackdrop"></div>
-
-<!-- synced:menu -->
-<script src="Script.js"></script>
-<script src="forms.js"></script>
 </body>
 </html>

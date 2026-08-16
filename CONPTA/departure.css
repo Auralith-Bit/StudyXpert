@@ -890,13 +890,13 @@ img {
   object-fit: contain;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
   .faq-container { flex-direction: column; align-items: center; gap: 40px; }
   .faq-content, .faq-illustration { max-width: 100%; width: 100%; }
   .faq-illustration { padding-top: 0; }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .faq-section { padding: 60px 20px; }
   .faq-title { font-size: 30px; }
   .faq-answer p { padding-left: 22px; }

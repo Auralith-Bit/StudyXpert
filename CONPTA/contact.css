@@ -711,13 +711,7 @@ opacity: 90%;
 .faq-section {
     padding: 60px 40px;
     gap: 40px;
-}
-}
-
-@media (max-width: 900px) {
-.faq-section {
     flex-direction: column;
-    padding: 0px 24px;
 }
 .faq-content, .faq-illustration {
     max-width: 100%;

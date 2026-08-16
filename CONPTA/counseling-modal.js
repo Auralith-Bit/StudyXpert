@@ -284,8 +284,8 @@
         success.classList.remove('active');
         form.reset();
         if (countrySel) countrySel.value = country || '';
-        if (country && hiddenCountry) {
-            hiddenCountry.value = country;
+        if (hiddenCountry) {
+            hiddenCountry.value = country || '';
         }
 
         overlay.querySelector('.cm-step-item.active') && overlay.querySelector('.cm-step-item.active').classList.remove('active');
