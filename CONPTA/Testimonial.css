@@ -1067,7 +1067,7 @@ body {
 }
 
 /* --- SITE FOOTER --- */
-.site-footer1 {
+.site-footer {
     background-color: var(--navy-dark-blue, #010a26);
     padding: 60px 40px 0; 
 }
@@ -1319,5 +1319,22 @@ body {
   
   .cta-subtitle {
     font-size: 1rem;
+  }
+}
+
+/* Compact avatar strip for very small screens */
+@media (max-width: 360px) {
+  .avatar-row {
+    gap: 8px;
+  }
+
+  .avatar-item {
+    width: 44px;
+    height: 44px;
+  }
+
+  .avatar-item.active {
+    width: 60px;
+    height: 60px;
   }
 }

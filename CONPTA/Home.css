@@ -387,6 +387,7 @@
     margin: 0 auto 40px auto !important; 
 }
 .testimonials-section .testimonial-card {
+
     background-color: #ffffff !important;
     border: 1px solid #eef2f6 !important; 
     border-radius: 15px !important; 
@@ -401,13 +402,13 @@
     display: flex !important;
     flex-direction: column !important;
     justify-content: space-between !important;
-}
 
-.testimonials-section .testimonial-card {
+
     background-color: #ffffff !important;
     border: 1px solid #dbe1e8 !important; 
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06) !important; 
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
+
 }
 
 .testimonials-section .navigation-row {

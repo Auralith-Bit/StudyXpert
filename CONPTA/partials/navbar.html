@@ -1,0 +1,110 @@
+<!-- ============================================================
+  CANONICAL NAVBAR (StudyXperts) — single source of truth.
+  This file is NOT a standalone page. It is the shared layout
+  header used by every page.
+
+  ACTIVE-STATE TOKENS (see tools/sync-layout.mjs for the per-page map):
+    Top-level items:  {{ACTIVE_HOME}} {{ACTIVE_STUDY}} {{ACTIVE_TESTPREP}}
+                      {{ACTIVE_SERVICES}} {{ACTIVE_EXPLORE}} {{ACTIVE_BLOG}}
+                      {{ACTIVE_CONTACT}}
+        -> replaced with  `active`  or  ``  (empty)
+    Dropdown links:   {{ACTIVE_SUB_AU}} {{ACTIVE_SUB_UK}} {{ACTIVE_SUB_EU}}
+                      {{ACTIVE_SUB_NZ}} {{ACTIVE_SUB_CA}}
+                      {{ACTIVE_SUB_IELTS}} {{ACTIVE_SUB_PTE}}
+                      {{ACTIVE_SUB_STUDENT}} {{ACTIVE_SUB_VISA}}
+                      {{ACTIVE_SUB_SCHOLAR}} {{ACTIVE_SUB_DEPART}}
+                      {{ACTIVE_SUB_ABOUT}} {{ACTIVE_SUB_GALLERY}}
+                      {{ACTIVE_SUB_TESTIMONIAL}}
+        -> replaced with  `class="active-dropdown-link"`  or  ``  (empty)
+
+  Rules of thumb when editing:
+    * Only ONE top-level item may carry `active` per page.
+    * If a dropdown is open/active, its parent .nav-item gets `active`
+      AND exactly one child link gets `class="active-dropdown-link"`.
+    * Keep <nav id="navMenu">, #menuToggleBtn and #menuBackdrop ids in
+      place — the inline menu script on every page depends on them.
+  ============================================================ -->
+
+<!-- ===== TOP INFORMATION BAR ===== -->
+<div class="top-bar">
+    <div class="top-bar-container">
+        <div class="contact-info">
+            <a href="tel:+9779800793374"><i class="fa-solid fa-phone"></i> +977 9800793374</a>
+            <a href="mailto:Study Xperts24@gmail.com"><i class="fa-solid fa-envelope"></i> Study Xperts24@gmail.com</a>
+            <span><i class="fa-solid fa-clock"></i> 6:00 AM - 9:00 PM</span>
+            <a href="https://wa.me/9779712098500" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +977 9712098500</a>
+        </div>
+        <div class="social-links">
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@studyxperts?_r=1&_t=ZS-989qhb0m1MP" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.instagram.com/study_xperts?igsh=cDN0d3Z0OWxmdWw5&utm_source=qr" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1EKE9e5Ci7/?mibextid=wwXIfr" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+    </div>
+</div>
+
+<!-- ===== MAIN HEADER / NAVIGATION ===== -->
+<header class="main-header">
+    <div class="header-container">
+
+        <a href="Home.html" class="brand-logo-link">
+            <img src="logo.png" alt="Study Xperts Consultancy Logo" class="custom-picture-logo" loading="eager" decoding="async" fetchpriority="high">
+            <span class="logo-text">Study<span class="highlight">Xperts</span></span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+            <div class="nav-item {{ACTIVE_HOME}}">
+                <a href="Home.html" class="nav-link">Home</a>
+            </div>
+            <div class="nav-item dropdown {{ACTIVE_STUDY}}">
+                <a href="#" class="nav-link">Study Abroad <i class="fa-solid fa-chevron-down"></i></a>
+                <div class="dropdown-panel">
+                    <a href="StudyInAustralia.html" {{ACTIVE_SUB_AU}}>Study in Australia</a>
+                    <a href="uk.html" {{ACTIVE_SUB_UK}}>Study in UK</a>
+                    <a href="StudyinEurope.html" {{ACTIVE_SUB_EU}}>Study in Europe</a>
+                    <a href="StudyInNewZealand.html" {{ACTIVE_SUB_NZ}}>Study in New Zealand</a>
+                    <a href="StudyInCanada.html" {{ACTIVE_SUB_CA}}>Study in Canada</a>
+                </div>
+            </div>
+            <div class="nav-item dropdown {{ACTIVE_TESTPREP}}">
+                <a href="#" class="nav-link">Test Prep <i class="fa-solid fa-chevron-down"></i></a>
+                <div class="dropdown-panel">
+                    <a href="check.html" {{ACTIVE_SUB_IELTS}}>IELTS Coaching</a>
+                    <a href="PTE.html" {{ACTIVE_SUB_PTE}}>PTE Academic</a>
+                </div>
+            </div>
+            <div class="nav-item dropdown {{ACTIVE_SERVICES}}">
+                <a href="#" class="nav-link">Services <i class="fa-solid fa-chevron-down"></i></a>
+                <div class="dropdown-panel">
+                    <a href="studentcon1.html" {{ACTIVE_SUB_STUDENT}}>Student Counseling</a>
+                    <a href="visaAss2.html" {{ACTIVE_SUB_VISA}}>Visa Assistance</a>
+                    <a href="scholarship.html" {{ACTIVE_SUB_SCHOLAR}}>Scholarship Guidance</a>
+                    <a href="departure.html" {{ACTIVE_SUB_DEPART}}>Pre-Departure Briefing</a>
+                </div>
+            </div>
+            <div class="nav-item dropdown {{ACTIVE_EXPLORE}}">
+                <a href="#" class="nav-link">Explore <i class="fa-solid fa-chevron-down"></i></a>
+                <div class="dropdown-panel">
+                    <a href="about.html" {{ACTIVE_SUB_ABOUT}}>About</a>
+                    <a href="gallery.html" {{ACTIVE_SUB_GALLERY}}>Gallery</a>
+                    <a href="Testimonial.html" {{ACTIVE_SUB_TESTIMONIAL}}>Testimonials</a>
+                </div>
+            </div>
+            <div class="nav-item {{ACTIVE_BLOG}}">
+                <a href="blog.html" class="nav-link">Blog</a>
+            </div>
+            <div class="nav-item {{ACTIVE_CONTACT}}">
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+        </nav>
+
+        <div class="cta-wrapper">
+            <a href="eligibility.html" class="btn-cta">Free Counseling</a>
+        </div>
+        <button class="menu-toggle-btn" id="menuToggleBtn" aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars open-icon"></i>
+            <i class="fa-solid fa-xmark close-icon"></i>
+        </button>
+
+    </div>
+</header>

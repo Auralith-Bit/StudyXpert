@@ -770,6 +770,7 @@ body {
 }
 
 .stats-strip-container {
+
     position: relative;
     z-index: 2; 
     width: 85%;
@@ -778,15 +779,15 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
 
-.stats-strip-container {
+
     width: 92%; 
     max-width: 1440px; 
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
+
 }
 
 .stat-box-item {
@@ -963,19 +964,11 @@ body::-webkit-scrollbar {
     line-height: 1.35;
 }
 
-.feature-card-item:hover {
-    background-color: #fdf2f2;
-    border-color: #fee2e2;
-    transform: translateX(4px);
-}
 
-.feature-card-item:hover .check-icon-circle {
-    background-color: var(--brand-red);
-}
 
-.feature-card-item:hover .check-icon-circle i {
-    color: var(--white);
-}
+
+
+
 
 /* --- DARK STATS STRIP STYLES --- */
 .stats-strip-section {
@@ -1423,33 +1416,17 @@ body::-webkit-scrollbar {
 }
 
 /* --- PAGINATION TOGGLE LOGIC --- */
-.page-radio {
-    display: none;
-}
 
-.grid-page-1,
-.grid-page-2 {
-    display: none;
-}
+
+
 
 /* UK Toggle Grid Pages based on selected Radio Button */
-#page1:checked ~ .grid-page-1 {
-    display: grid;
-}
 
-#page2:checked ~ .grid-page-2 {
-    display: grid;
-}
+
+
 
 /* Active Pagination Button Styles */
-#page1:checked ~ .pagination-wrapper .lbl-p1,
-#page2:checked ~ .pagination-wrapper .lbl-p2 {
-    background-color: #fef2f2;
-    border-color: #fca5a5;
-    color: #dc2626;
-    font-weight: 700;
-    cursor: default;
-}
+
 
 @media (max-width: 1024px) {
     .uni-grid-container {
@@ -1464,11 +1441,7 @@ body::-webkit-scrollbar {
 }
 
     /*how you get you there*/
-  *{margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-}
+  
 
         html, body {
             width: 100%;
@@ -1486,7 +1459,7 @@ body::-webkit-scrollbar {
     align-items: center;
     position: relative;
     background: linear-gradient(rgba(13, 27, 52, 0.82), rgba(17, 31, 59, 0.82)), 
-                url('images/passport.png') center/cover no-repeat fixed;
+                url('images/passport.jpg') center/cover no-repeat fixed;
     padding: 80px 20px;
     font-family: 'Inter', sans-serif;
     overflow: hidden;
@@ -2819,18 +2792,19 @@ testimonial-section {
 
         /* ======== Testimonials Section ======== */
 .testimonials-section {
+
     position: relative !important;
     overflow: hidden !important; 
     padding-bottom: 140px !important; 
-}
 
-.testimonials-section {
+
     position: relative !important;
     margin-top: -40px !important; 
     background-color: #e6e7e8 !important;
     padding: 60px 80px 30px 80px !important; 
     width: 100% !important;
     overflow: visible !important; 
+
 }
 
 .testimonials-section::after {
@@ -2917,6 +2891,7 @@ testimonial-section {
     margin: 0 auto 40px auto !important; 
 }
 .testimonials-section .testimonial-card {
+
     background-color: #ffffff !important;
     border: 1px solid #eef2f6 !important; 
     border-radius: 15px !important; 
@@ -2931,13 +2906,13 @@ testimonial-section {
     display: flex !important;
     flex-direction: column !important;
     justify-content: space-between !important;
-}
 
-.testimonials-section .testimonial-card {
+
     background-color: #ffffff !important;
     border: 1px solid #dbe1e8 !important; 
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06) !important; 
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
+
 }
 
 .testimonials-section .navigation-row {
@@ -3075,16 +3050,7 @@ testimonial-section {
     align-items: center;
     gap: 8px;
 }
-.testimonials-section .navigation-row {
-    display: flex !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-    width: 100% !important;
-    max-width: 1200px !important;
-    clear: both !important;
-    margin-top: 20px !important;
-    margin-bottom: 20px !important;
-}
+
 
 .testimonials-section .page-num {
     width: 40px !important;
@@ -3113,11 +3079,7 @@ testimonial-section {
     border-color: #e51d24 !important;
     background-color: #fcdad9 !important;
 }
-.testimonials-section .pagination-container {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
+
 
 .testimonials-section .page-dots {
     color: #64748b !important;
@@ -3132,12 +3094,7 @@ testimonial-section {
     margin-bottom: 20px !important;
 }
 
-.testimonials-section .header-area,
-.testimonials-section .cards-grid,
-.testimonials-section .navigation-row {
-    position: relative !important;
-    z-index: 5 !important;
-}
+
 
 @media (max-width: 650px) {
     .testimonials-section .arrow-btn {

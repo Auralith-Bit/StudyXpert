@@ -328,6 +328,19 @@
   gap: 45px;
   align-items: start;
 }
+
+@media (max-width: 900px) {
+  .blog-article-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .blog-article {
+    padding: 32px 20px;
+  }
+}
 /* Main Article Left Card */
 .featured-post-card {
   background: #ffffff;
