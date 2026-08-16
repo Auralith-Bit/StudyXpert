@@ -367,7 +367,7 @@ img {
   font-weight: 700;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   .hero-stats { flex-wrap: wrap; gap: 12px 0; }
   .hero-stat { width: 50%; border-left: none; padding: 8px 0; }
 }
@@ -1219,12 +1219,12 @@ img {
   font-size: 14px;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 992px) {
   .booking-container { flex-direction: column; }
   .booking-form-card { border-top-left-radius: 0; border-bottom-left-radius: 0; }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 640px) {
   .booking-section { padding: 40px 16px; }
   .booking-info { padding: 40px 24px; }
   .booking-title { font-size: 28px; }
@@ -1826,11 +1826,11 @@ img {
 /* =========================================================
    RESPONSIVE MEDIA QUERIES
    ========================================================= */
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
   .nav-pill { display: none; }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 992px) {
   .guidance-container { grid-template-columns: 1fr; gap: 40px; }
   .benefits-grid { grid-template-columns: repeat(2, 1fr); }
   .blog-article-layout { grid-template-columns: 1fr; }
@@ -1850,7 +1850,7 @@ img {
   .footer-container { grid-template-columns: 1fr 1fr; }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 640px) {
   .benefits-grid { grid-template-columns: 1fr; }
   .benefits-title { font-size: 30px; }
   .benefits-section { padding: 60px 20px; }

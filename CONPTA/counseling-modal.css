@@ -255,7 +255,7 @@
     font-weight: 700;
     text-align: right;
 }
-@media (max-width: 480px) {
+@media (max-width: 540px) {
     .counseling-modal-card {
         padding: 28px 20px;
         margin: 10px;

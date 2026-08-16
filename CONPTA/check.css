@@ -421,7 +421,7 @@ font-family: serif;
 }
 
 /* Mobile Responsive */
-@media (max-width: 480px) {
+@media (max-width: 600px) {
 .hero-stats {
     flex-wrap: wrap;
     gap: 16px 0;
@@ -430,15 +430,24 @@ font-family: serif;
 
 .hero-stat {
     flex: 1 1 50%;
-    width: 50%;
     padding: 8px 0;
-    border-left: none;
 }
 
 .hero-stat:not(:first-child)::before {
     display: none; 
 }
 }
+    @media (max-width: 600px) {
+        .hero-stats {
+            flex-wrap: wrap;
+            gap: 12px 0;
+        }
+        .hero-stat {
+            width: 50%;
+            border-left: none;
+            padding: 8px 0;
+        }
+    }
 
     /* Container Layout */
     .card-container {
@@ -582,13 +591,13 @@ font-family: serif;
         letter-spacing: 0.2px;
     }
 
-    @media (max-width: 1024px) {
+    @media(max-width: 992px) {
         .stats-section { background-attachment: scroll; padding: 30px 0; }
         .shr-container { justify-content: center; gap: 16px; }
         .shr-item { flex: 1 1 45%; }
     }
 
-    @media (max-width: 480px) {
+    @media(max-width: 480px) {
         .shr-item { flex: 1 1 100%; max-width: none; padding: 14px 16px; }
         .shr-number { font-size: 28px; }
     }
@@ -743,7 +752,7 @@ margin: 0;
    ========================================== */
 
 /* Tablet (Below 992px) */
-@media (max-width: 1024px) {
+@media (max-width: 992px) {
 .grid {
     flex-direction: column;
 }
@@ -754,7 +763,7 @@ margin: 0;
 }
 
 /* Mobile (Below 640px) */
-@media (max-width: 480px) {
+@media (max-width: 640px) {
 .card-grid {
     grid-template-columns: 1fr; /* Stack cards vertically on mobile */
 }
@@ -1229,7 +1238,7 @@ font-weight: 600;
 }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 650px) {
 .testimonials-section {
     padding: 40px 24px !important; 
 }
@@ -1327,7 +1336,7 @@ font-weight: 600 !important;
 padding: 0 4px !important;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 650px) {
 .testimonials-section .arrow-btn {
     width: 42px;
     height: 42px;
@@ -1661,7 +1670,7 @@ width: 16px;
 height: 16px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
 .cta-booking-card {
     flex-direction: column;
     border-radius: 18px;
@@ -1877,7 +1886,7 @@ line-height:1.5;
 margin:0;
 }
 
-@media (max-width: 768px) {
+@media (max-width:900px){
 .why-grid{grid-template-columns:1fr;}
 .feature-card{grid-row:auto;grid-column:auto;min-height:auto;}
 }
@@ -2049,7 +2058,7 @@ font-size: 11.5px;
     padding-right: 10px;
 }
 }
-@media (max-width: 480px) {
+@media (max-width: 640px) {
 .footer-container {
     grid-template-columns: 1fr;
 }
@@ -2081,7 +2090,7 @@ font-size: 11.5px;
         transition: all 0.3s ease;
     }
 
-    @media (max-width: 1024px) {
+    @media (max-width: 1140px) {
         .nav-link {
             padding: 10px 12px;
             font-size: 13.5px;

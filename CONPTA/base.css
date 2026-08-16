@@ -565,11 +565,13 @@ body {
     }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 640px) {
     .footer-container {
         grid-template-columns: 1fr;
     }
+}
 
+@media (max-width: 640px) {
     .top-bar-container {
         flex-wrap: wrap;
         justify-content: center;
@@ -592,7 +594,9 @@ body {
         height: 28px;
         font-size: 12px;
     }
+}
 
+@media (max-width: 360px) {
     .header-container {
         width: 100%;
         padding: 0 12px;

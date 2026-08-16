@@ -254,12 +254,12 @@ box-shadow: 0 6px 16px rgba(201, 33, 39, 0.35);
 transform: translateY(-1px);
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 992px) {
 .qr-grid {
     grid-template-columns: repeat(2, 1fr);
 }
 }
-@media (max-width: 480px) {
+@media (max-width: 576px) {
 .qr-grid {
     grid-template-columns: 1fr;
 }
