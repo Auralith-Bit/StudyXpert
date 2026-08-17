@@ -684,4 +684,155 @@ min-height: 44px;
     .site-footer {
         padding: 40px 20px 0;
     }
+
+    .top-bar {
+        padding: 8px 0;
+        font-size: 11px;
+    }
+
+    .contact-info a,
+    .contact-info span {
+        font-size: 11px;
+    }
+
+    .footer-col h4 {
+        font-size: 12.5px;
+        margin-bottom: 12px;
+    }
+
+    .footer-col p,
+    .footer-col ul a,
+    .footer-contact-item span,
+    .footer-contact-item a {
+        font-size: 11px;
+    }
+
+    .footer-subscribe-box {
+        padding: 16px;
+    }
+
+    .footer-subscribe-form input {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+    .footer-socials a {
+        width: 36px;
+        height: 36px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 400px) {
+    .top-bar {
+        padding: 6px 0;
+        font-size: 10px;
+    }
+
+    .top-bar-container {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .contact-info {
+        gap: 4px 8px;
+    }
+
+    .contact-info a,
+    .contact-info span {
+        font-size: 10px;
+        gap: 4px;
+    }
+
+    .header-container {
+        padding: 0 10px;
+    }
+
+    .brand-logo-link .logo-text {
+        font-size: 16px;
+        letter-spacing: -0.8px;
+    }
+
+    .custom-picture-logo {
+        height: 32px;
+        width: 32px;
+    }
+
+    .brand-logo-link {
+        gap: 6px;
+    }
+
+    .btn-cta {
+        padding: 8px 12px;
+        font-size: 11px;
+        min-height: 40px;
+    }
+
+    .nav-link {
+        padding: 8px 6px;
+        font-size: 11px;
+    }
+
+    .whatsapp-float {
+        width: 46px;
+        height: 46px;
+        font-size: 22px;
+        bottom: 14px;
+        right: 14px;
+    }
+
+    .site-footer {
+        padding: 30px 16px 0;
+    }
+
+    .footer-container {
+        gap: 20px;
+        padding-bottom: 30px;
+    }
+
+    .footer-col h4 {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .footer-col p,
+    .footer-col ul a,
+    .footer-contact-item span,
+    .footer-contact-item a {
+        font-size: 10.5px;
+    }
+
+    .footer-subscribe-box {
+        padding: 14px;
+        border-radius: 8px;
+    }
+
+    .footer-subscribe-form input {
+        padding: 8px 10px;
+        font-size: 10px;
+    }
+
+    .footer-subscribe-form button {
+        width: 36px;
+        font-size: 12px;
+    }
+
+    .footer-socials {
+        gap: 6px;
+    }
+
+    .footer-socials a {
+        width: 34px;
+        height: 34px;
+        font-size: 10px;
+    }
+
+    .footer-bottom-bar {
+        padding: 16px;
+        margin-top: 16px;
+    }
+
+    .footer-bottom-bar p {
+        font-size: 10px;
+    }
 }

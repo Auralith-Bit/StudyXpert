@@ -1082,3 +1082,85 @@ grid-template-columns: repeat(2, 1fr);
     padding: 0 16px;
   }
 }
+
+@media (max-width: 400px) {
+  .about-container {
+    padding: 0 12px;
+  }
+
+  .diagram-container {
+    transform: scale(0.55);
+  }
+
+  .stats-container {
+    gap: 20px 12px;
+  }
+
+  .stat-item {
+    padding: 8px 0;
+  }
+
+  .stat-number {
+    font-size: 22px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+
+  .brand-title {
+    font-size: 22px;
+  }
+
+  .mv-container {
+    padding: 0 12px;
+  }
+
+  .trust-container {
+    padding: 0 12px;
+  }
+
+  .trust-grid {
+    gap: 12px;
+  }
+
+  .values-container {
+    padding: 0 12px;
+  }
+
+  .values-grid {
+    gap: 12px;
+  }
+
+  .choose-us-container {
+    padding: 0 12px;
+  }
+
+  .choose-us-card {
+    padding: 16px;
+  }
+
+  .choose-us-card h3 {
+    font-size: 14px;
+  }
+
+  .choose-us-card p {
+    font-size: 12px;
+  }
+
+  .hero-section {
+    min-height: 40vh;
+  }
+
+  .hero-container {
+    padding: 14px 12px;
+  }
+
+  .hero-content h1 {
+    font-size: 20px;
+  }
+
+  .hero-content p {
+    font-size: 12px;
+  }
+}

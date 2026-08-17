@@ -2651,3 +2651,165 @@ body::-webkit-scrollbar {
         border-radius: 14px;
     }
 }
+
+@media (max-width: 400px) {
+    .hero-container {
+        padding: 14px 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+    }
+
+    .info-pill-badge {
+        font-size: 10px;
+        padding: 5px 12px;
+    }
+
+    .hero-btn {
+        padding: 10px 18px;
+        font-size: 12px;
+    }
+
+    .why-choose-section {
+        padding: 32px 12px;
+    }
+
+    .feature-card-item {
+        padding: 14px;
+    }
+
+    .feature-card-item h3 {
+        font-size: 14px;
+    }
+
+    .feature-card-item p {
+        font-size: 12px;
+    }
+
+    .stats-section {
+        padding: 32px 12px;
+    }
+
+    .stats-number {
+        font-size: 22px;
+    }
+
+    .stats-label {
+        font-size: 11px;
+    }
+
+    .intakes-section {
+        padding: 32px 12px;
+    }
+
+    .intakes-table th {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .intakes-table td {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .scholarships-section {
+        padding: 32px 0;
+    }
+
+    .scholarships-title {
+        font-size: 20px;
+    }
+
+    .budget-section {
+        padding: 32px 0;
+    }
+
+    .budget-title {
+        font-size: 20px;
+    }
+
+    .faq-section-inner {
+        padding: 0 12px;
+    }
+
+    .faq-section-inner h3 {
+        font-size: 18px;
+    }
+
+    .cta-booking-left h2 {
+        font-size: 18px;
+    }
+
+    .cta-booking-left, .cta-booking-right {
+        padding: 18px 14px;
+    }
+
+    .cta-booking-card {
+        border-radius: 12px;
+    }
+
+    .testimonials-section {
+        padding: 24px 12px !important;
+    }
+
+    .testimonials-section .testimonial-card {
+        padding: 20px 16px;
+        min-height: 260px;
+    }
+
+    .testimonials-section .review-text {
+        font-size: 13px;
+    }
+
+    .testimonials-section .user-details h4 {
+        font-size: 13px;
+    }
+
+    .testimonials-section .user-details p {
+        font-size: 11px;
+    }
+
+    .testimonials-section .arrow-btn {
+        width: 36px;
+        height: 36px;
+    }
+
+    .faq-section {
+        gap: 24px;
+        padding: 24px 12px;
+    }
+
+    .faq-section .faq-content h2 {
+        font-size: 20px;
+    }
+
+    .faq-section .faq-question {
+        padding: 12px 14px;
+        font-size: 12px;
+    }
+
+    .faq-section .faq-answer p {
+        font-size: 12px;
+        padding: 4px 14px 14px 14px;
+    }
+
+    .cta-form-grid {
+        gap: 12px;
+    }
+
+    .cta-form-grid .form-group label {
+        font-size: 12px;
+    }
+
+    .cta-form-grid .form-group input,
+    .cta-form-grid .form-group select,
+    .cta-form-grid .form-group textarea {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+}

@@ -414,3 +414,45 @@ text-align: right;
     padding: 24px 20px;
   }
 }
+
+@media (max-width: 400px) {
+  .info-panel {
+    padding: 28px 16px;
+  }
+
+  .info-panel h2 {
+    font-size: 20px;
+  }
+
+  .info-panel p {
+    font-size: 12px;
+  }
+
+  .form-panel {
+    padding: 20px 14px;
+  }
+
+  .form-card {
+    padding: 20px 16px;
+  }
+
+  .form-card h3 {
+    font-size: 16px;
+  }
+
+  .form-group label {
+    font-size: 12px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .submit-btn {
+    padding: 12px;
+    font-size: 13px;
+  }
+}

@@ -1712,4 +1712,187 @@ margin:0;
   .why-section {
     padding: 20px 16px 40px;
   }
+
+  .hero-container {
+    padding: 16px;
+  }
+
+  .hero-content h1 {
+    font-size: 22px;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+  }
+
+  .hero-stats {
+    padding: 14px 12px;
+  }
+
+  .hero-stat {
+    padding: 0 12px;
+  }
+
+  .hero-stat-label {
+    font-size: 11px;
+  }
+
+  .hero-stat-value {
+    font-size: 13px;
+  }
+
+  .info-pill-badge {
+    font-size: 11px;
+    padding: 6px 14px;
+  }
+
+  .shr-item {
+    padding: 12px 14px;
+  }
+
+  .shr-number {
+    font-size: 24px;
+  }
+
+  .cta-booking-left h2 {
+    font-size: 20px;
+  }
+
+  .cta-booking-left, .cta-booking-right {
+    padding: 20px 16px;
+  }
+
+  .tips-outer {
+    padding: 24px 14px;
+  }
+
+  .tips-section {
+    padding: 20px 14px;
+  }
+
+  .why-section {
+    padding: 16px 14px 32px;
+  }
+
+  .why-card h3 {
+    font-size: 13px;
+  }
+
+  .why-card p {
+    font-size: 10.5px;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-container {
+    padding: 14px 12px;
+  }
+
+  .hero-content h1 {
+    font-size: 20px;
+  }
+
+  .hero-content p {
+    font-size: 12px;
+    margin-bottom: 18px;
+  }
+
+  .hero-stats {
+    padding: 12px 10px;
+    border-radius: 8px;
+  }
+
+  .hero-stat {
+    padding: 0 8px;
+  }
+
+  .hero-stat-label {
+    font-size: 10px;
+  }
+
+  .hero-stat-value {
+    font-size: 12px;
+  }
+
+  .info-pill-badge {
+    font-size: 10px;
+    padding: 5px 12px;
+    margin-bottom: 12px;
+  }
+
+  .shr-item {
+    padding: 10px 12px;
+  }
+
+  .shr-number {
+    font-size: 22px;
+  }
+
+  .cta-booking-left h2 {
+    font-size: 18px;
+  }
+
+  .cta-booking-left, .cta-booking-right {
+    padding: 18px 14px;
+  }
+
+  .cta-form-grid {
+    gap: 12px;
+  }
+
+  .tips-outer {
+    padding: 20px 12px;
+  }
+
+  .tips-section {
+    padding: 18px 12px;
+  }
+
+  .tips-cards-container {
+    gap: 14px;
+  }
+
+  .why-section {
+    padding: 14px 12px 28px;
+  }
+
+  .why-card {
+    padding: 14px;
+  }
+
+  .why-card h3 {
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+
+  .why-card p {
+    font-size: 10px;
+  }
+
+  .section {
+    padding: 20px 12px;
+  }
+
+  .faq-section {
+    gap: 24px;
+    padding: 24px 12px;
+  }
+
+  .faq-section .faq-content h2 {
+    font-size: 20px;
+  }
+
+  .faq-section .faq-question {
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+
+  .faq-section .faq-answer p {
+    font-size: 12px;
+    padding: 4px 14px 14px 14px;
+  }
+
+  .hero-section {
+    min-height: 40vh;
+  }
 }

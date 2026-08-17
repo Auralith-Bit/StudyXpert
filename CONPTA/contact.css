@@ -881,3 +881,133 @@ opacity: 90%;
     .hero-container { padding: 10px 20px; }
     .faq-section { padding: 40px 20px; }
 }
+
+@media (max-width: 480px) {
+    .stats-strip-container {
+        flex-wrap: wrap;
+    }
+
+    .faq-section {
+        gap: 32px;
+        padding: 32px 16px;
+    }
+
+    .faq-accordion-item {
+        padding: 12px 14px;
+    }
+
+    .map-info-card {
+        width: 160px;
+    }
+
+    .office-map-wrapper {
+        height: 260px;
+    }
+
+    .hero-container {
+        padding: 10px 16px;
+    }
+
+    .hero-content h1 {
+        font-size: 22px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .contact-info-panel,
+    .contact-form-panel {
+        padding: 20px 16px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-container {
+        padding: 10px 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+    }
+
+    .stats-strip-container {
+        gap: 12px;
+    }
+
+    .stat-box-item {
+        padding: 12px;
+    }
+
+    .stat-box-item h3 {
+        font-size: 18px;
+    }
+
+    .stat-item {
+        padding: 8px 0;
+    }
+
+    .stat-number {
+        font-size: 22px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .faq-section {
+        gap: 24px;
+        padding: 24px 12px;
+    }
+
+    .faq-accordion-item {
+        padding: 10px 12px;
+    }
+
+    .map-info-card {
+        width: 140px;
+    }
+
+    .map-info-image {
+        height: 70px;
+    }
+
+    .office-map-wrapper {
+        height: 220px;
+    }
+
+    .why-us-card {
+        padding: 16px;
+    }
+
+    .why-us-card h3 {
+        font-size: 13px;
+    }
+
+    .why-us-card p {
+        font-size: 11px;
+    }
+
+    .contact-info-panel,
+    .contact-form-panel {
+        padding: 16px 12px;
+    }
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+
+    .hero-section {
+        min-height: 40vh;
+    }
+}

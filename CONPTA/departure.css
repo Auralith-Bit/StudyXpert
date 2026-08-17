@@ -1441,3 +1441,64 @@ img {
   .cta-btn { padding: 12px 18px; font-size: 13px; }
   .guidance-title { font-size: 26px; }
 }
+
+@media (max-width: 400px) {
+  .cta-btn { padding: 10px 14px; font-size: 12px; }
+  .guidance-title { font-size: 22px; }
+
+  .process-card {
+    padding: 14px;
+    max-width: 240px;
+  }
+
+  .process-card h3 {
+    font-size: 13px;
+  }
+
+  .process-card p {
+    font-size: 11px;
+  }
+
+  .section-heading h2 {
+    font-size: 22px;
+  }
+
+  .section-heading p {
+    font-size: 12px;
+  }
+
+  .timeline-item {
+    padding-bottom: 20px;
+  }
+
+  .timeline-item.left {
+    padding-right: 24px;
+  }
+
+  .timeline-item.right {
+    padding-left: 24px;
+  }
+
+  .timeline-content h3 {
+    font-size: 14px;
+  }
+
+  .timeline-content p {
+    font-size: 11px;
+  }
+
+  .faq-section {
+    gap: 24px;
+    padding: 24px 12px;
+  }
+
+  .faq-section .faq-question {
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+
+  .faq-section .faq-answer p {
+    font-size: 12px;
+    padding: 4px 14px 14px 14px;
+  }
+}

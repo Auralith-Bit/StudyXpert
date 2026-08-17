@@ -955,3 +955,77 @@ body {
     font-size: 26px;
   }
 }
+
+@media (max-width: 400px) {
+  .avatar-row {
+    gap: 6px;
+  }
+
+  .avatar-item {
+    width: 38px;
+    height: 38px;
+  }
+
+  .avatar-item.active {
+    width: 52px;
+    height: 52px;
+  }
+
+  .stats-container {
+    gap: 16px 12px;
+  }
+
+  .stat-item {
+    padding: 8px 0;
+  }
+
+  .stat-number {
+    font-size: 20px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+
+  .stats-counter-section {
+    padding: 32px 16px;
+  }
+
+  .blog-hero-content h1 {
+    font-size: 22px;
+  }
+
+  .reviews-title {
+    font-size: 22px;
+  }
+
+  .video-header h2 {
+    font-size: 20px;
+  }
+
+  .testimonial-card {
+    padding: 20px 16px;
+    min-height: 260px;
+  }
+
+  .testimonial-card .review-text {
+    font-size: 13px;
+  }
+
+  .testimonial-card .user-details h4 {
+    font-size: 13px;
+  }
+
+  .testimonial-card .user-details p {
+    font-size: 11px;
+  }
+
+  .blog-hero1 {
+    padding: 40px 16px;
+    min-height: 35vh;
+  }
+
+  .blog-hero1 h1 {
+    font-size: 24px;
+  }
+}

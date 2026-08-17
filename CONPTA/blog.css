@@ -429,3 +429,146 @@
     height: 40px;
   }
 }
+
+@media (max-width: 480px) {
+  .blog-hero {
+    padding: 60px 16px;
+    min-height: 38vh;
+  }
+
+  .blog-hero-content h1 {
+    font-size: 26px;
+  }
+
+  .blog-article {
+    padding: 24px 16px;
+  }
+
+  .post-title {
+    font-size: 22px;
+  }
+
+  .blog-article-heading {
+    font-size: 20px;
+  }
+
+  .blog-article-text {
+    font-size: 14px;
+  }
+
+  .sidebar-widget {
+    padding: 20px 16px;
+  }
+
+  .tag-pill {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  .recent-post-thumb {
+    width: 52px;
+    height: 52px;
+  }
+
+  .recent-post-info h4 {
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 400px) {
+  .blog-hero {
+    padding: 48px 12px;
+    min-height: 32vh;
+  }
+
+  .blog-hero-content h1 {
+    font-size: 22px;
+    letter-spacing: -0.1px;
+  }
+
+  .hero-badge {
+    font-size: 10px;
+    padding: 5px 14px;
+  }
+
+  .hero-breadcrumbs {
+    font-size: 12px;
+  }
+
+  .blog-article {
+    padding: 20px 12px;
+  }
+
+  .blog-article-layout {
+    gap: 24px;
+  }
+
+  .post-title {
+    font-size: 20px;
+  }
+
+  .blog-article-heading {
+    font-size: 18px;
+    margin: 24px 0 12px;
+  }
+
+  .blog-article-text {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+  }
+
+  .post-meta {
+    gap: 14px;
+    font-size: 12px;
+    margin-top: 14px;
+    margin-bottom: 12px;
+  }
+
+  .article-share-bar {
+    gap: 10px;
+    margin-top: 28px;
+    padding-top: 18px;
+  }
+
+  .share-title {
+    font-size: 13px;
+  }
+
+  .share-box {
+    width: 34px;
+    height: 34px;
+    font-size: 12px;
+  }
+
+  .sidebar-widget {
+    padding: 18px 14px;
+  }
+
+  .widget-title {
+    font-size: 18px;
+  }
+
+  .widget-tags {
+    gap: 8px;
+  }
+
+  .tag-pill {
+    padding: 7px 12px;
+    font-size: 11px;
+  }
+
+  .recent-post-item {
+    gap: 10px;
+    padding: 12px 0;
+  }
+
+  .recent-post-thumb {
+    width: 48px;
+    height: 48px;
+  }
+
+  .recent-post-info h4 {
+    font-size: 12px;
+  }
+}

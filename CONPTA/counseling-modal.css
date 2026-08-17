@@ -264,3 +264,47 @@
         grid-template-columns: 1fr;
     }
 }
+
+@media (max-width: 400px) {
+    .counseling-modal-card {
+        padding: 22px 16px;
+        margin: 8px;
+        border-radius: 12px;
+    }
+
+    .cm-modal-header h2 {
+        font-size: 18px;
+    }
+
+    .cm-modal-header p {
+        font-size: 12px;
+    }
+
+    .cm-form-group label {
+        font-size: 12px;
+    }
+
+    .cm-form-group input,
+    .cm-form-group select,
+    .cm-form-group textarea {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .cm-submit-btn {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .cm-summary-row {
+        gap: 8px;
+    }
+
+    .cm-summary-label {
+        font-size: 11px;
+    }
+
+    .cm-summary-value {
+        font-size: 12px;
+    }
+}
