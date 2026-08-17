@@ -194,7 +194,7 @@ body {
 }
 
 /* Responsive adjustments */
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
     .gallery-grid {
         grid-template-columns: repeat(2, 1fr);
         column-gap: 20px;
@@ -202,7 +202,7 @@ body {
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .gallery-grid {
         grid-template-columns: 1fr;
     }
@@ -392,16 +392,17 @@ body {
 }
 
 /* Responsive Scaling */
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
     .video-stories-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .video-stories-grid {
         grid-template-columns: 1fr;
     }
+    .video-stories-section { padding: 40px 20px; }
 }
 
 /* --- FOLLOW ALONG / INSTAGRAM SECTION --- */
@@ -543,19 +544,24 @@ body {
 }
 
 /* Responsive Scaling */
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
     .follow-grid {
         grid-template-columns: repeat(3, 1fr);
     }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 480px) {
     .follow-grid {
         grid-template-columns: repeat(2, 1fr);
     }
     .follow-header h2 {
         font-size: 28px;
     }
+}
+
+@media (max-width: 768px) {
+    .follow-section { padding: 40px 20px; }
+    .blog-hero1 { padding: 40px 20px; }
 }
 
 
@@ -637,8 +643,31 @@ body {
     background-color: rgba(0, 0, 0, 0.5);
     padding: 8px 20px;
     border-radius: 20px;
-    white-space: nowrap;
+    white-space: normal;
 }
 .gallery-card {
     cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .video-header h2 {
+    font-size: 26px;
+  }
+  .gallery-lightbox-overlay {
+    padding: 16px;
+  }
+  .gallery-lightbox-arrow {
+    width: 36px;
+    height: 36px;
+  }
+  .lb-arrow-left {
+    left: 8px;
+  }
+  .lb-arrow-right {
+    right: 8px;
+  }
+  .gallery-lightbox-caption {
+    font-size: 12px;
+    padding: 6px 14px;
+  }
 }

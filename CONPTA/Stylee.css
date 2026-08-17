@@ -271,6 +271,7 @@ body {
         max-width: 320px;
         text-align: center;
     }
+    .hero-container { padding: 10px 20px; }
 }
 
 @media (max-width: 480px) {
@@ -506,7 +507,7 @@ body {
 }
 
 .stats-strip-section {
-    background-image: url('images/studyAUS.png'); 
+    background-image: url('images/studyAUS.jpg'); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -596,6 +597,10 @@ html, body {
 html::-webkit-scrollbar, 
 body::-webkit-scrollbar {
     display: none; 
+}
+
+@media (max-width: 768px) {
+    .stats-strip-section { background-attachment: scroll; }
 }
 
 /* --- WHY CHOOSE AUSTRALIA DESIGN GRID --- */

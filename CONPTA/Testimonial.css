@@ -562,13 +562,13 @@ body {
 }
 
 /* Responsive adjustments */
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
   .reviews-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .reviews-grid {
     grid-template-columns: 1fr;
   }
@@ -643,13 +643,13 @@ body {
 }
 
 /* Responsive adjustments */
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
   .stats-container {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 480px) {
   .stats-container {
     grid-template-columns: 1fr;
   }
@@ -830,13 +830,13 @@ body {
     line-height: 1.1;
 }
 /* Responsive Scaling */
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
     .video-stories-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .video-stories-grid {
         grid-template-columns: 1fr;
     }
@@ -899,6 +899,7 @@ body {
 
 /* Responsive design for mobile screens */
 @media (max-width: 768px) {
+  .stats-counter-section { background-attachment: scroll; }
   .cta-banner {
     padding: 60px 16px;
   }
@@ -910,10 +911,24 @@ body {
   .cta-subtitle {
     font-size: 1rem;
   }
+
+  .video-testimonial-section {
+    padding: 40px 20px;
+  }
+  .carousel-container {
+    gap: 16px;
+  }
+  .nav-arrow {
+    width: 36px;
+    height: 36px;
+  }
+  .video-slider-wrapper {
+    height: 280px;
+  }
 }
 
 /* Compact avatar strip for very small screens */
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .avatar-row {
     gap: 8px;
   }
@@ -926,5 +941,17 @@ body {
   .avatar-item.active {
     width: 60px;
     height: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .blog-hero-content h1 {
+    font-size: 28px;
+  }
+  .reviews-title {
+    font-size: 28px;
+  }
+  .video-header h2 {
+    font-size: 26px;
   }
 }

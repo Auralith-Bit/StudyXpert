@@ -400,3 +400,17 @@ text-align: right;
     padding: 30px 20px;
 }
 }
+@media (max-width: 480px) {
+  .form-grid-2col {
+    grid-template-columns: 1fr;
+  }
+  .info-panel {
+    padding: 40px 24px;
+  }
+  .form-panel {
+    padding: 24px 16px;
+  }
+  .form-card {
+    padding: 24px 20px;
+  }
+}

@@ -186,7 +186,7 @@ align-items: center;
   margin: 0;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
   .about-container {
 grid-template-columns: 1fr; 
 gap: 40px;
@@ -311,13 +311,13 @@ justify-content: center;
     .node-admission   { background: linear-gradient(135deg, #c91818, #990f0f); }
     .node-decision    { background: linear-gradient(135deg, #e0920b, #b57200); }
 
-    @media (max-width: 992px) {
+    @media (max-width: 1024px) {
         .about-container {
             padding: 0 24px;
         }
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 768px) {
         .about-section {
             overflow: hidden;
         }
@@ -327,7 +327,7 @@ justify-content: center;
         }
     }
 
-    @media (max-width: 400px) {
+    @media (max-width: 480px) {
         .about-container {
             padding: 0 16px;
         }
@@ -493,6 +493,8 @@ flex-direction: column;
 gap: 20px;
 padding: 0 30px;
   }
+  .stats-section { background-attachment: scroll; }
+  .hero-container { padding: 10px 20px; }
 }
 
 /* stats-section */
@@ -682,14 +684,14 @@ width: 40%;
   margin: 0;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
   .choose-us-grid {
 grid-template-columns: repeat(2, 1fr);
 gap: 25px;
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .choose-us-grid {
 grid-template-columns: 1fr;
   }
@@ -863,7 +865,7 @@ grid-template-columns: 1fr;
 }
 
 /* Responsive */
-@media (max-width: 900px) {
+@media (max-width: 768px) {
   .team-cards {
 flex-direction: column;
 align-items: center;
@@ -951,13 +953,13 @@ width: 280px;
   color: #4a4a4a;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
   .trust-grid {
 grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 480px) {
   .trust-grid {
 grid-template-columns: 1fr;
   }
@@ -1049,16 +1051,34 @@ grid-template-columns: 1fr;
   line-height: 1.5;
 }
 /* Responsive */
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
   .values-grid {
 grid-template-columns: repeat(2, 1fr);
   }
 }
-@media (max-width: 576px) {
+@media (max-width: 480px) {
+  .stats-container {
+    gap: 30px 16px;
+  }
+  .stat-item {
+    width: 100%;
+  }
+  .brand-title {
+    font-size: 28px;
+  }
+  .mv-container {
+    padding: 0 20px;
+  }
+  .trust-container {
+    padding: 0 16px;
+  }
   .values-container {
-padding: 0 20px;
+    padding: 0 16px;
   }
   .values-grid {
-grid-template-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+  .choose-us-container {
+    padding: 0 16px;
   }
 }

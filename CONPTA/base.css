@@ -95,6 +95,11 @@ html::-webkit-scrollbar { width: 0px; background: transparent; }
     display: flex;
     align-items: center;
     transition: all 0.2s ease;
+    min-width: 40px;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .social-links a:hover {
@@ -266,15 +271,22 @@ html::-webkit-scrollbar { width: 0px; background: transparent; }
 
 /* --- CALL TO ACTION BUTTON --- */
 .btn-cta {
-    text-decoration: none;
-    background-color: var(--brand-red);
-    color: var(--white);
-    padding: 12px 26px;
-    border-radius: 8px;
-    font-size: 14px;
-    font-weight: 600;
-    display: inline-block;
-    transition: background-color 0.2s ease;
+text-decoration: none;
+background-color: var(--brand-red);
+color: var(--white);
+padding: 12px 26px;
+border-radius: 8px;
+font-size: 14px;
+font-weight: 600;
+display: inline-block;
+transition: background-color 0.2s ease;
+}
+/* HIGH: Increase touch target for accessibility - min 44px height */
+.btn-cta {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .btn-cta:hover {
@@ -446,8 +458,8 @@ html::-webkit-scrollbar { width: 0px; background: transparent; }
 }
 
 .footer-socials a {
-    width: 30px;
-    height: 30px;
+    width: 40px;
+    height: 40px;
     border-radius: 50%;
     background-color: rgb(255, 255, 255);
     color: #000000;
@@ -589,7 +601,7 @@ html::-webkit-scrollbar { width: 0px; background: transparent; }
     }
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1024px) {
     .nav-link {
         padding: 10px 10px;
         font-size: 13.5px;
@@ -663,8 +675,13 @@ html::-webkit-scrollbar { width: 0px; background: transparent; }
         width: 36px;
     }
 
-    .btn-cta {
-        padding: 10px 14px;
-        font-size: 12px;
+.btn-cta {
+padding: 10px 14px;
+font-size: 12px;
+min-height: 44px;
+}
+
+    .site-footer {
+        padding: 40px 20px 0;
     }
 }

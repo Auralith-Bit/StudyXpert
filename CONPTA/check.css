@@ -198,7 +198,7 @@ font-family: serif;
 }
 
 /* Mobile Responsive */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
 .hero-stats {
     flex-wrap: wrap;
     gap: 16px 0;
@@ -214,7 +214,7 @@ font-family: serif;
     display: none; 
 }
 }
-    @media (max-width: 600px) {
+    @media (max-width: 768px) {
         .hero-stats {
             flex-wrap: wrap;
             gap: 12px 0;
@@ -291,7 +291,7 @@ font-family: serif;
         .card-container {
             flex-direction: column;
             gap: 40px;
-            padding: 70px;
+            padding: 20px;
             margin-bottom: 60px;
         }
 
@@ -368,13 +368,13 @@ font-family: serif;
         letter-spacing: 0.2px;
     }
 
-    @media(max-width: 992px) {
+    @media (max-width: 1024px) {
         .stats-section { background-attachment: scroll; padding: 30px 0; }
         .shr-container { justify-content: center; gap: 16px; }
         .shr-item { flex: 1 1 45%; }
     }
 
-    @media(max-width: 480px) {
+    @media (max-width: 480px) {
         .shr-item { flex: 1 1 100%; max-width: none; padding: 14px 16px; }
         .shr-number { font-size: 28px; }
     }
@@ -402,6 +402,10 @@ font-family: serif;
 background-color: #eef0f7;
 padding: 60px 110px;
 font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@media (max-width: 768px) {
+    .section { padding: 40px 20px; }
 }
 
 .section-header {
@@ -528,8 +532,8 @@ margin: 0;
    RESPONSIVE DESIGN (TABLET & MOBILE)
    ========================================== */
 
-/* Tablet (Below 992px) */
-@media (max-width: 992px) {
+/* Tablet (Below 1024px) */
+@media (max-width: 1024px) {
 .grid {
     flex-direction: column;
 }
@@ -539,8 +543,8 @@ margin: 0;
 }
 }
 
-/* Mobile (Below 640px) */
-@media (max-width: 640px) {
+/* Mobile (Below 768px) */
+@media (max-width: 768px) {
 .card-grid {
     grid-template-columns: 1fr; /* Stack cards vertically on mobile */
 }
@@ -1015,7 +1019,7 @@ font-weight: 600;
 }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 768px) {
 .testimonials-section {
     padding: 40px 24px !important; 
 }
@@ -1113,7 +1117,7 @@ font-weight: 600 !important;
 padding: 0 4px !important;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 768px) {
 .testimonials-section .arrow-btn {
     width: 42px;
     height: 42px;
@@ -1447,7 +1451,7 @@ width: 16px;
 height: 16px;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
 .cta-booking-card {
     flex-direction: column;
     border-radius: 18px;
@@ -1663,7 +1667,22 @@ line-height:1.5;
 margin:0;
 }
 
-@media (max-width:900px){
+@media (max-width: 768px){
 .why-grid{grid-template-columns:1fr;}
 .feature-card{grid-row:auto;grid-column:auto;min-height:auto;}
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 24px 16px;
+  }
+  .tips-outer {
+    padding: 30px 16px;
+  }
+  .tips-section {
+    padding: 24px 16px;
+  }
+  .why-section {
+    padding: 20px 16px 40px;
+  }
 }

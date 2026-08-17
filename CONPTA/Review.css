@@ -254,12 +254,12 @@ box-shadow: 0 6px 16px rgba(201, 33, 39, 0.35);
 transform: translateY(-1px);
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
 .qr-grid {
     grid-template-columns: repeat(2, 1fr);
 }
 }
-@media (max-width: 576px) {
+@media (max-width: 480px) {
 .qr-grid {
     grid-template-columns: 1fr;
 }
@@ -441,6 +441,11 @@ align-items: center;
 justify-content: center;
 transition: all 0.2s ease;
 }
+/* HIGH: Increase touch target for accessibility */
+.custom-radio {
+    min-width: 44px;
+    min-height: 44px;
+}
 .custom-radio:hover input ~ .radio-mark {
 border-color: #c92127;
 }
@@ -466,10 +471,45 @@ background: #c92127;
     gap: 18px;
 }
 .col-criteria {
-    min-width: 200px;
+    min-width: 180px;
 }
 .col-rating {
-    min-width: 80px;
+    min-width: 70px;
+}
+/* CRITICAL: Matrix table - improved mobile scroll with visual hint */
+.matrix-table-wrapper {
+    position: relative;
+    border-radius: 12px;
+    box-shadow: 0 0 0 1px #b8cce6;
+}
+.matrix-table-wrapper::after {
+    content: '← Scroll →';
+    position: absolute;
+    bottom: 8px;
+    right: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #64748b;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 4px 8px;
+    border-radius: 4px;
+    pointer-events: none;
+}
+.matrix-table th {
+    padding: 14px 12px;
+    font-size: 12px;
+}
+.matrix-table td {
+    padding: 12px;
+}
+.criteria-text {
+    font-size: 13px;
+    padding: 12px;
+}
+/* Scale table mobile layout */
+.rating-options-wrapper {
+    gap: 25px !important;
+    justify-content: space-around !important;
 }
 }
 
@@ -590,5 +630,18 @@ stroke: #ffffff;
 }
 .col-scale {
     min-width: 50px;
+}
+.hero-container { padding: 10px 20px; }
+.counsellor-rating-box { padding: 30px 20px; }
+/* MODERATE: Hero height and button sizing */
+.hero-section {
+    height: auto;
+    min-height: 300px;
+    padding-bottom: 40px;
+}
+.review-btn {
+    max-width: 200px;
+    padding: 12px 20px;
+    font-size: 13px;
 }
 }

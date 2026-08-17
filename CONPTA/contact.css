@@ -306,6 +306,12 @@ z-index: 3;
     .form-row {
         flex-direction: column;
     }
+    .contact-info-panel {
+        padding: 28px 20px;
+    }
+    .contact-form-panel {
+        padding: 24px 20px;
+    }
 }
 
 
@@ -437,13 +443,13 @@ s
     font-weight: 500;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
     .why-us-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 480px) {
     .why-us-grid {
         grid-template-columns: 1fr;
     }
@@ -524,10 +530,13 @@ font-weight: 600;
 letter-spacing: 0.3px;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
 .stats-section {
     background-attachment: scroll; 
     padding: 1px 0;
+}
+.stats-strip-section {
+    background-attachment: scroll;
 }
 .stats-container { 
     justify-content: center;
@@ -692,6 +701,10 @@ color: #475569;
 line-height: 1.6;
 }
 
+@media (max-width: 768px) {
+    .faq-answer p { padding: 4px 10px 12px 10px; }
+}
+
 .faq-illustration {
 flex: 0.9;
 display: flex;
@@ -843,7 +856,7 @@ opacity: 90%;
     border-top: 8px solid #3a9247;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .office-map-wrapper {
         height: 320px;
     }
@@ -853,4 +866,6 @@ opacity: 90%;
     .map-info-image {
         height: 85px;
     }
+    .hero-container { padding: 10px 20px; }
+    .faq-section { padding: 40px 20px; }
 }

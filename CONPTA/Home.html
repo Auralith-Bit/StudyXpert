@@ -2240,6 +2240,61 @@ background-size: cover;
     background-color: var(--primary-red);
     display: inline-block !important;
 }
+    /* ====== MOBILE RESPONSIVE OVERRIDES ====== */
+    @media (max-width: 768px) {
+        .appointment-form-row {
+            grid-template-columns: 1fr;
+        }
+        .wcu-main-image {
+            height: auto;
+            max-height: 300px;
+        }
+        .network-img-box {
+            height: auto;
+            max-height: 260px;
+        }
+        .wcu-header h2,
+        .network-header h2,
+        .destinations-header h2,
+        .test-prep-section .prep-header h2 {
+            font-size: 28px;
+        }
+        .network-card-container {
+            padding: 24px;
+            gap: 30px;
+        }
+        .process-container {
+            width: 100%;
+            gap: 30px;
+        }
+        .process-section {
+            padding: 40px 0 !important;
+        }
+        .stats-section {
+            background-attachment: scroll;
+        }
+    }
+    @media (max-width: 480px) {
+        .network-card-container {
+            padding: 20px;
+            gap: 24px;
+        }
+        .process-container {
+            gap: 20px;
+        }
+        .process-section {
+            padding: 30px 0 !important;
+        }
+        .wcu-main-image {
+            max-height: 220px;
+        }
+        .network-img-box {
+            max-height: 200px;
+        }
+        .floating-card-container {
+            margin-top: 20px;
+        }
+    }
     </style>
 
 <link rel="stylesheet" href="base.css">
