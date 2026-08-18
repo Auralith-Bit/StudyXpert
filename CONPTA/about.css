@@ -202,7 +202,9 @@ justify-content: center;
         position: relative;
         width: 450px;
         height: 450px;
+        flex: 0 0 auto;
         flex-shrink: 0;
+        margin-left: 60px !important;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -259,13 +261,15 @@ justify-content: center;
 
 
     .center-core h3 {
+        font-family: 'Lora', 'Georgia', serif !important;
         font-size: 18px;
         color: #0b1b3d;
-        font-weight: 800;
+        font-weight: 700 !important;
+        letter-spacing: -0.5px !important;
     }
 
     .center-core h3 span {
-        color: #c0192b;
+        color: #c91818 !important;
     }
 
     .center-core p {
@@ -317,23 +321,22 @@ justify-content: center;
         }
     }
 
+    @media (max-width: 992px) {
+        .diagram-container {
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }
+    }
+
     @media (max-width: 768px) {
         .about-section {
             overflow: hidden;
-        }
-
-        .diagram-container {
-            zoom: 0.72;
         }
     }
 
     @media (max-width: 480px) {
         .about-container {
             padding: 0 16px;
-        }
-
-        .diagram-container {
-            zoom: 0.66;
         }
     }
 
@@ -1088,10 +1091,6 @@ grid-template-columns: repeat(2, 1fr);
     padding: 0 12px;
   }
 
-  .diagram-container {
-    transform: scale(0.55);
-  }
-
   .stats-container {
     gap: 20px 12px;
   }
@@ -1162,5 +1161,79 @@ grid-template-columns: repeat(2, 1fr);
 
   .hero-content p {
     font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-container {
+    padding: 0 8px;
+  }
+
+  .stats-container {
+    gap: 16px 8px;
+  }
+
+  .stat-number {
+    font-size: 20px;
+  }
+
+  .stat-label {
+    font-size: 10px;
+  }
+
+  .brand-title {
+    font-size: 20px;
+  }
+
+  .mv-container {
+    padding: 0 8px;
+  }
+
+  .trust-container {
+    padding: 0 8px;
+  }
+
+  .trust-grid {
+    gap: 8px;
+  }
+
+  .values-container {
+    padding: 0 8px;
+  }
+
+  .values-grid {
+    gap: 8px;
+  }
+
+  .choose-us-container {
+    padding: 0 8px;
+  }
+
+  .choose-us-card {
+    padding: 12px;
+  }
+
+  .choose-us-card h3 {
+    font-size: 13px;
+  }
+
+  .choose-us-card p {
+    font-size: 11px;
+  }
+
+  .hero-section {
+    min-height: 36vh;
+  }
+
+  .hero-container {
+    padding: 12px 8px;
+  }
+
+  .hero-content h1 {
+    font-size: 18px;
+  }
+
+  .hero-content p {
+    font-size: 11px;
   }
 }
