@@ -10,7 +10,7 @@ A multi-page static website for **StudyXperts**, a study abroad consultancy base
 |--------|-------|
 | Phone | +977 9800793374 |
 | WhatsApp | +977 9712098500 |
-| Email | studyxperts24@gmail.com |
+| Email | studyxperts1@gmail.com |
 | Address | S.N.P-04, Bhairahawa, Nepal |
 | Hours | Sunday – Friday, 6:00 AM – 9:00 PM |
 
@@ -229,4 +229,4 @@ python -m http.server 8080 --directory CONPTA
 
 **StudyXperts**
 S.N.P-04, Bhairahawa, Nepal
-studyxperts24@gmail.com | +977 9800793374
+studyxperts1@gmail.com | +977 9800793374
